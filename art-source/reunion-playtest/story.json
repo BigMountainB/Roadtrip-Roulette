@@ -1,6 +1,6 @@
 {
  "_about": "Reunion branch (/dialogue2) script. Edited by Claude and by the page's Publish my edits button (apply-edits.mjs). Fictional draft for owner review.",
- "version": "2026-11-24-published-mwva1xvq",
+ "version": "2026-12-01-published-mx4zt3fu",
  "cast": [
   {
    "id": "brendan",
@@ -824,7 +824,7 @@
       },
       {
        "speaker": "Brendan",
-       "text": "How did you…? No. For future potential contract obligations I can't get into details, but it’s in Spokane."
+       "text": "How did you…? No. Due to future potential-contract obligations I can't get into the details, but it will be in Spokane."
       },
       {
        "speaker": "Brendan",
@@ -871,14 +871,64 @@
         "twidth": 23
        }
       },
-      "How did you…? No. For future potential contract obligations I can't get into details, but it’s in Spokane.": {
+      "Oh gosh! That’s a drive. Will you please get your windshield fixed before you leave??": {
+       "img": 1,
+       "x": 51.4,
+       "y": 75.4,
+       "w": 45.5,
+       "tip": {
+        "x": 74.5,
+        "y": 79
+       },
+       "style": {
+        "bamt": 15,
+        "bstyle": "pointy"
+       }
+      },
+      "I'll pay for it.": {
+       "img": 3,
+       "x": 33.4,
+       "y": 16.4,
+       "w": 14.3,
+       "tip": {
+        "x": 55.4,
+        "y": 115.4
+       },
+       "style": {
+        "color": "cream",
+        "tbase": 3,
+        "tshape": "straight",
+        "tcurve": 20,
+        "twidth": 15
+       }
+      },
+      "I'm going to roadtrip it out there and maybe pick up some gigs along the way.": {
+       "img": 1,
+       "x": 6,
+       "y": 61.7,
+       "w": 31.6,
+       "tip": {
+        "x": 32.3,
+        "y": 71.6
+       },
+       "style": {
+        "kind": "voice",
+        "color": "white",
+        "border": "shout",
+        "rad": 30,
+        "bstyle": "solid",
+        "tbase": 2,
+        "tcurve": 70
+       }
+      },
+      "How did you…? No. Due to future potential-contract obligations I can't get into the details, but it will be in Spokane.": {
        "img": 0,
        "x": 8.2,
        "y": 64.2,
        "w": 49.6,
        "tip": {
-        "x": 63.9,
-        "y": 42.9
+        "x": 69.8,
+        "y": 46.2
        },
        "style": {
         "kind": "voice",
@@ -886,62 +936,6 @@
         "rad": 25,
         "tbase": 3,
         "tcurve": -60
-       }
-      },
-      "Oh gosh! That’s a drive. Will you please get your windshield fixed before you leave??": {
-       "img": 1,
-       "x": 56.5,
-       "y": 74.3,
-       "w": 38.5,
-       "tip": {
-        "x": 76.1,
-        "y": 78.4
-       },
-       "style": {
-        "bw": 2,
-        "bamt": 10,
-        "rad": 26,
-        "bstyle": "pointy",
-        "tshape": "bolt",
-        "twidth": 24
-       }
-      },
-      "I'll pay for it.": {
-       "img": 2,
-       "x": 22.1,
-       "y": 14.8,
-       "w": 22.8,
-       "tip": {
-        "x": 54.7,
-        "y": 115
-       },
-       "style": {
-        "color": "cream",
-        "tbase": 4.5,
-        "tshape": "straight",
-        "tcurve": 45,
-        "twidth": 15
-       }
-      },
-      "I'm going to roadtrip it out there and maybe pick up some gigs along the way.": {
-       "img": 1,
-       "x": 11.7,
-       "y": 61.5,
-       "w": 24.5,
-       "tip": {
-        "x": 33.9,
-        "y": 68.5
-       },
-       "style": {
-        "kind": "voice",
-        "color": "white",
-        "border": "shout",
-        "bw": 2,
-        "rad": 32,
-        "bstyle": "solid",
-        "tbase": 2,
-        "tcurve": 100,
-        "twidth": 19
        }
       }
      },

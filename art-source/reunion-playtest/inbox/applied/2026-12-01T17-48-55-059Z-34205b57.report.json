@@ -1,0 +1,22 @@
+{
+ "version": "2026-12-01-published-mx4zt3fu",
+ "applied": [
+  {
+   "chapter": "mom",
+   "changed": "How did you…? No. For future potential contract obligations I can't get into details, but it’s in Spokane.",
+   "now": "How did you…? No. Due to future potential-contract obligations I can't get into the details, but it will be in Spokane."
+  },
+  {
+   "chapter": "mom",
+   "layout": "Incoming: Mom",
+   "images": [
+    "mom-call-1",
+    "mom-call-2",
+    "mom-call-4"
+   ],
+   "bubbles": 4
+  }
+ ],
+ "skipped": [],
+ "notes": []
+}
