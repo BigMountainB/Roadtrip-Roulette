@@ -1049,6 +1049,10 @@
      },
      "beats": [
       {
+       "speaker": "Scene",
+       "text": "The bill: $0. Mom called the shop and paid before he got there."
+      },
+      {
        "speaker": "Mom",
        "text": "Got the invoice! Thank you for letting me do this, honey."
       },
@@ -1063,7 +1067,7 @@
      ],
      "end": "He’s going to the reunion. And he’s going to have something to show for it.",
      "nextChapter": "issaquah",
-     "artDesc": "Brendan’s phone: a text thread with Mom (“Got the invoice! Thank you for letting me do this, honey.” / “Eat something green today.”) with the glass shop behind it."
+     "artDesc": "(No new art needed — owner 2026-12-01. Optional: reuse the Woods Coffee or a car-interior image behind this.)"
     },
     "glassSelf": {
      "title": "Not noticing it",
@@ -1074,12 +1078,16 @@
      "beats": [
       {
        "speaker": "Scene",
-       "text": "He told Mom he didn’t notice the crack. He noticed it every day. He pays for the windshield himself and doesn’t tell her."
+       "text": "The bill: $300. He told Mom he didn’t notice the crack. He noticed it every day."
+      },
+      {
+       "speaker": "Scene",
+       "text": "He pays it himself and doesn’t tell her."
       }
      ],
      "end": "He’s going to the reunion. And he’s going to have something to show for it.",
      "nextChapter": "issaquah",
-     "artDesc": "Brendan at the glass shop counter wincing as he pays; on the counter, his phone shows Mom’s last text, unanswered."
+     "artDesc": "(No new art needed — owner 2026-12-01. Optional: reuse the Woods Coffee or a car-interior image behind this.)"
     },
     "woods": {
      "title": "Woods Coffee",
@@ -1288,7 +1296,7 @@
        "to": "glassSelf"
       }
      ],
-     "artDesc": "Back at the Bellevue glass shop: Brendan admires a spotless new windshield, his reflection grinning back at him."
+     "artDesc": "(No new art needed — owner 2026-12-01. Optional: reuse the Woods Coffee or a car-interior image behind this.)"
     }
    }
   },
