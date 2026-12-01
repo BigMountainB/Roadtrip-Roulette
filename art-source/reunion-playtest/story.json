@@ -246,7 +246,8 @@
         "twidth": 17
        }
       }
-     }
+     },
+     "artDesc": "Small panel at Spud on Alki: Andrew laughs with his mouth full of fries, waving a hand like the idea of being removed as ASB president is absurd; Brendan smirks across the table."
     },
     "noBand": {
      "title": "No band yet",
@@ -368,7 +369,8 @@
        "y": 3.3,
        "w": 35.6
       }
-     }
+     },
+     "artDesc": "Spud on Alki, just after Andrew leaves: Sarah (match her character reference sheet) stops at Brendan’s table, delighted and surprised, hand on her chest. Brendan stares hard at his phone, trying to disappear into it."
     },
     "touring": {
      "title": "Selective accuracy",
@@ -383,7 +385,8 @@
       }
      ],
      "art": "brendan",
-     "next": "booking"
+     "next": "booking",
+     "artDesc": "Close on Sarah smiling warmly; behind her, Brendan stands a little straighter, chest out, clearly enjoying a moment he hasn’t technically earned."
     },
     "commercial": {
      "title": "The audience",
@@ -398,7 +401,8 @@
       }
      ],
      "art": "brendan",
-     "next": "booking"
+     "next": "booking",
+     "artDesc": "Sarah, wide-eyed and impressed, leans in. Brendan holds up a hand like a man declining to discuss his many contracts."
     },
     "honest": {
      "title": "An actual achievement",
@@ -413,7 +417,8 @@
       }
      ],
      "art": "brendan",
-     "next": "booking"
+     "next": "booking",
+     "artDesc": "Sarah, genuinely happy for him, gives Brendan a playful shove on the shoulder; he grins, a little embarrassed."
     },
     "booking": {
      "title": "An opening appears",
@@ -444,7 +449,8 @@
        "label": "How many people are we talking?",
        "to": "number"
       }
-     ]
+     ],
+     "artDesc": "Split panel: Sarah at Spud on Alki holding up her phone toward Brendan; on the screen, a message from the reunion organizer reads “We still need someone to play on Saturday.”"
     },
     "dj": {
      "title": "The entertainment budget",
@@ -463,7 +469,8 @@
       }
      ],
      "art": "sarah",
-     "next": "poster"
+     "next": "poster",
+     "artDesc": "Brendan’s phone screen: the organizer’s messages about the DJ backing out, with Sarah’s reply “We were awful to everybody.” Brendan’s thumb hovers."
     },
     "number": {
      "title": "An unhelpful estimate",
@@ -478,7 +485,8 @@
       }
      ],
      "art": "brendan",
-     "next": "poster"
+     "next": "poster",
+     "artDesc": "Brendan’s phone screen: the organizer’s message about second marriages; Brendan’s reply “Could you express that in chairs?” Small inset of Brendan deadpan."
     },
     "poster": {
      "title": "Pending confirmation",
@@ -498,7 +506,8 @@
      ],
      "art": "brendan",
      "end": "A booking is possible. So is pretending he never saw this.",
-     "nextChapter": "crew"
+     "nextChapter": "crew",
+     "artDesc": "Brendan’s phone showing a mock-up concert poster — “LIVE SATURDAY — BRENDAN” — using a very old, awkward high-school photo of him. His thumb is on “Save image.”"
     }
    }
   },
@@ -682,7 +691,8 @@
      "style": {
       "kind": "text",
       "color": "white"
-     }
+     },
+     "artDesc": "(…continued) Brendan’s phone in his hand, the crew’s group chat filling with Andrew’s, Dan’s and Jay’s replies one bubble at a time."
     },
     "panic": {
      "title": "The comfortable option",
@@ -745,7 +755,8 @@
        "y": 79.8,
        "w": 32.6
       }
-     }
+     },
+     "artDesc": "(…continued) The group chat after Brendan snitches: rapid-fire replies from Dan, Andrew, Jay and Aaron; Brendan winces at the screen."
     },
     "help": {
      "title": "A separate message",
@@ -805,7 +816,8 @@
        "y": 16.7,
        "w": 44
       }
-     }
+     },
+     "artDesc": "A separate one-on-one text thread between Brendan and Yusen on Brendan’s phone; Brendan in the driver’s seat, smiling at Yusen’s “Bring shoes you can walk in.”"
     }
    }
   },
@@ -1004,7 +1016,8 @@
      "images": [
       "opening-honest",
       "mom-drivesafe-1"
-     ]
+     ],
+     "artDesc": "Mom on the phone at the climbing gym, smiling with relief; inset of Brendan in the car, a little touched."
     },
     "offered": {
      "title": "Just thought I’d offer",
@@ -1016,7 +1029,8 @@
      ],
      "art": "brendan",
      "end": "Scene ends.",
-     "nextChapter": "bellevue"
+     "nextChapter": "bellevue",
+     "artDesc": "Mom on the phone at the climbing gym, smile fading to a small, patient sigh; inset of Brendan wincing at the cracked windshield."
     }
    }
   },
@@ -1024,33 +1038,8 @@
    "id": "bellevue",
    "title": "Woods Coffee",
    "sub": "Some people never left.",
-   "start": "glass",
+   "start": "woods",
    "nodes": {
-    "glass": {
-     "title": "New glass",
-     "art": "brendan",
-     "style": {
-      "kind": "voice"
-     },
-     "artDesc": "(Optional small panel) A Bellevue auto-glass shop: a technician lifts the cracked windshield out of Brendan’s car while Brendan, coffee-less and hopeful, points down the street.",
-     "beats": [
-      {
-       "speaker": "Scene",
-       "text": "Bellevue. The glass shop says ninety minutes for a new windshield. Woods Coffee is two blocks away."
-      }
-     ],
-     "branch": [
-      {
-       "if": {
-        "windshield": "mom"
-       },
-       "to": "glassMom"
-      },
-      {
-       "to": "glassSelf"
-      }
-     ]
-    },
     "glassMom": {
      "title": "Mom’s treat",
      "art": "brendan",
@@ -1072,7 +1061,9 @@
        "text": "Coffee beans are green at first."
       }
      ],
-     "next": "woods"
+     "end": "He’s going to the reunion. And he’s going to have something to show for it.",
+     "nextChapter": "issaquah",
+     "artDesc": "Brendan’s phone: a text thread with Mom (“Got the invoice! Thank you for letting me do this, honey.” / “Eat something green today.”) with the glass shop behind it."
     },
     "glassSelf": {
      "title": "Not noticing it",
@@ -1086,7 +1077,9 @@
        "text": "He told Mom he didn’t notice the crack. He noticed it every day. He pays for the windshield himself and doesn’t tell her."
       }
      ],
-     "next": "woods"
+     "end": "He’s going to the reunion. And he’s going to have something to show for it.",
+     "nextChapter": "issaquah",
+     "artDesc": "Brendan at the glass shop counter wincing as he pays; on the counter, his phone shows Mom’s last text, unanswered."
     },
     "woods": {
      "title": "Woods Coffee",
@@ -1096,6 +1089,10 @@
      },
      "artDesc": "Interior of Woods Coffee in Bellevue: warm wood, big windows, a line at the counter. Brendan, holding a to-go cup, stands talking to his ex, Katie, who is seated at a table with her friend — the friend looks so much like her she could be her sister.",
      "beats": [
+      {
+       "speaker": "Scene",
+       "text": "Bellevue. His windshield is being replaced two blocks away, which gives him ninety minutes and a coffee budget."
+      },
       {
        "speaker": "Scene",
        "text": "He orders a drip coffee and turns around into his past."
@@ -1151,7 +1148,8 @@
        "text": "That’s half the state."
       }
      ],
-     "next": "reunion"
+     "next": "reunion",
+     "artDesc": "Woods Coffee: Katie (match her character reference sheet) raises an eyebrow, half-impressed, half-suspicious. Her friend (who looks like her sister) leans in. Brendan sips his coffee to buy time."
     },
     "honest": {
      "title": "Honest",
@@ -1169,7 +1167,8 @@
        "text": "I’m trying it out."
       }
      ],
-     "next": "reunion"
+     "next": "reunion",
+     "artDesc": "Woods Coffee: Katie tilts her head, surprised; Brendan gives a small, honest shrug."
     },
     "deflect": {
      "title": "Same old",
@@ -1187,7 +1186,8 @@
        "text": "Her friend laughs into her latte."
       }
      ],
-     "next": "reunion"
+     "next": "reunion",
+     "artDesc": "Woods Coffee: Katie rolls her eyes with a smirk; her friend laughs into her latte, foam on her lip."
     },
     "reunion": {
      "title": "For people with updates",
@@ -1247,8 +1247,8 @@
        "text": "He has no idea what he’s going to show them. He has a week to find out."
       }
      ],
-     "end": "Somewhere between the coffee shop and the glass shop, he decides: he’s going, and he’s going to have something to show for it.",
-     "nextChapter": "issaquah"
+     "next": "pickup",
+     "artDesc": "Woods Coffee: Brendan, jaw set, says “Wouldn’t miss it.” Katie’s smile freezes for half a second; her friend looks between them, delighted."
     },
     "silent": {
      "title": "The generous tip",
@@ -1262,8 +1262,33 @@
        "text": "He walks out with his coffee, a new windshield, and a plan he hasn’t told anyone. Including himself."
       }
      ],
-     "end": "He’s going to the reunion. And he’s going to have something to show for it.",
-     "nextChapter": "issaquah"
+     "next": "pickup",
+     "artDesc": "Brendan drops a generous tip in the jar at the counter and walks out without looking back, coffee raised in a small salute. Katie watches him go."
+    },
+    "pickup": {
+     "title": "New glass",
+     "art": "brendan",
+     "style": {
+      "kind": "voice"
+     },
+     "beats": [
+      {
+       "speaker": "Scene",
+       "text": "Ninety minutes later he picks up the car. The new windshield is so clean it’s unsettling."
+      }
+     ],
+     "branch": [
+      {
+       "if": {
+        "windshield": "mom"
+       },
+       "to": "glassMom"
+      },
+      {
+       "to": "glassSelf"
+      }
+     ],
+     "artDesc": "Back at the Bellevue glass shop: Brendan admires a spotless new windshield, his reflection grinning back at him."
     }
    }
   },
@@ -1355,7 +1380,8 @@
       }
      ],
      "end": "A slightly funny troll photo and an open mic in North Bend. The week could be going worse.",
-     "nextChapter": "northbend"
+     "nextChapter": "northbend",
+     "artDesc": "Yusen, walking the two dogs back to the car, points up the road toward North Bend; Brendan checks the troll photo on his phone, unimpressed with himself."
     },
     "hike": {
      "title": "Switchbacks",
@@ -1539,7 +1565,8 @@
       }
      ],
      "end": "A real booking. Well, a booking. North Bend, tomorrow night.",
-     "nextChapter": "northbend"
+     "nextChapter": "northbend",
+     "artDesc": "The promoter writes “LOAD-IN 7 PM” on the back of his business card and hands it over; Brendan pockets it like it might evaporate."
     },
     "keys": {
      "title": "Always in the car",
@@ -1558,7 +1585,8 @@
       }
      ],
      "end": "A real booking. Well, a booking. North Bend, tomorrow night — and a keyboard he doesn’t know how to play.",
-     "nextChapter": "northbend"
+     "nextChapter": "northbend",
+     "artDesc": "Yusen loads a keyboard on a stand into Brendan’s back seat with great ceremony; the promoter waves from his truck; the dogs supervise."
     }
    }
   },
@@ -1784,7 +1812,8 @@
        "text": "And now you."
       }
      ],
-     "next": "night"
+     "next": "night",
+     "artDesc": "At the Volition bar: Abbie smirks over her beer; Brendan raises his glass with mock dignity."
     },
     "truth": {
      "title": "The first true thing",
@@ -1802,7 +1831,8 @@
        "text": "She clinks his glass."
       }
      ],
-     "next": "night"
+     "next": "night",
+     "artDesc": "At the Volition bar: Abbie and Brendan clink glasses, both smiling for real; the string lights soften everything."
     },
     "harmony": {
      "title": "The encore",
@@ -1840,7 +1870,8 @@
       }
      ],
      "end": "Tomorrow: a shotgun wedding at Swiftwater. Tonight: wondering if he’ll ever see Abbie again.",
-     "nextChapter": "cleelum"
+     "nextChapter": "cleelum",
+     "artDesc": "Outside Volition at night: Abbie coils cables by the back door of the brewery; Brendan walks to his car, looking back over his shoulder."
     }
    }
   },
@@ -1960,7 +1991,8 @@
         "shelbyLunch": "yes"
        }
       }
-     ]
+     ],
+     "artDesc": "At the Swiftwater bar: Shelby (match her character reference sheet) points her wine glass at Brendan, smiling; he looks caught between yes and no. Wedding lights glow behind them."
     },
     "no": {
      "title": "Somewhere to be",
@@ -1979,7 +2011,8 @@
       }
      ],
      "end": "The wedding video is already climbing. He watches the view count more than the road.",
-     "nextChapter": "ellensburg"
+     "nextChapter": "ellensburg",
+     "artDesc": "Shelby raises her eyebrows, amused and a little impressed; Brendan looks out at the mountains, clearly thinking of someone else."
     },
     "maybe": {
      "title": "Penciled in",
@@ -1998,7 +2031,8 @@
       }
      ],
      "end": "The wedding video is already climbing. He watches the view count more than the road.",
-     "nextChapter": "ellensburg"
+     "nextChapter": "ellensburg",
+     "artDesc": "Brendan mimes writing in a tiny invisible notebook; Shelby laughs."
     },
     "yes": {
      "title": "It’s a date",
@@ -2017,7 +2051,8 @@
       }
      ],
      "end": "The wedding video is already climbing. He watches the view count more than the road.",
-     "nextChapter": "ellensburg"
+     "nextChapter": "ellensburg",
+     "artDesc": "Shelby clinks her glass against Brendan’s water bottle; he’s grinning, a little nervous."
     }
    }
   },
@@ -2173,7 +2208,8 @@
         "shelby": "passed"
        }
       }
-     ]
+     ],
+     "artDesc": "Brendan’s phone: Shelby’s text “Still penciled in? 🙂” Behind it, out of focus, Abbie leans on her van."
     },
     "planNo": {
      "title": "No pencil",
@@ -2200,7 +2236,8 @@
         "shelby": "declined"
        }
       }
-     ]
+     ],
+     "artDesc": "Abbie, arms crossed on top of a speaker, waits for an answer; Brendan smiles."
     },
     "yesKeep": {
      "title": "Old times",
@@ -2238,7 +2275,8 @@
        "text": "Abbie buys him a sandwich. He feels great and terrible at the same time, which is how most of his decisions feel."
       }
      ],
-     "end": "Shelby will remember this. So will he. Next stop: Vantage."
+     "end": "Shelby will remember this. So will he. Next stop: Vantage.",
+     "artDesc": "Brendan’s phone shows Shelby’s “Wow. Okay.” while, behind it, Abbie hands him a sandwich on the van’s tailgate."
     },
     "maybeKeep": {
      "title": "Inked",
@@ -2256,7 +2294,8 @@
        "text": "Lunch with Shelby is easy. They don’t talk about the divorce. They talk about the summer after graduation."
       }
      ],
-     "end": "An old friend back in his corner. Abbie, somewhere behind a soundboard. Next stop: Vantage."
+     "end": "An old friend back in his corner. Abbie, somewhere behind a soundboard. Next stop: Vantage.",
+     "artDesc": "A diner booth in Ellensburg: Shelby and Brendan laughing over lunch, a mountain of fries between them."
     },
     "maybeSkip": {
      "title": "Erased",
@@ -2275,7 +2314,8 @@
        "text": "He and Abbie eat lunch on the van’s tailgate."
       }
      ],
-     "end": "Lunch on a tailgate with Abbie. Shelby says no worries, and maybe means it. Next stop: Vantage."
+     "end": "Lunch on a tailgate with Abbie. Shelby says no worries, and maybe means it. Next stop: Vantage.",
+     "artDesc": "Brendan and Abbie on the van’s tailgate with sandwiches; his phone face-up beside him showing Shelby’s “No worries! 🙂”."
     },
     "noAbbie": {
      "title": "The tailgate",
