@@ -1,0 +1,91 @@
+{
+ "version": "2026-11-24-published-mwva1xvq",
+ "sentAt": "2026-12-01T17:48:55.059Z",
+ "edits": {
+  "mom": {
+   "How did you…? No. For future potential contract obligations I can't get into details, but it’s in Spokane.": {
+    "text": "How did you…? No. Due to future potential-contract obligations I can't get into the details, but it will be in Spokane.",
+    "note": "",
+    "speaker": "Brendan",
+    "title": "Mom calls",
+    "at": "2026-12-01T17:48:31.972Z"
+   }
+  }
+ },
+ "adds": {},
+ "layout": {
+  "mom": {
+   "call": {
+    "bubbles": {
+     "I'll pay for it.": {
+      "img": 3,
+      "x": 33.4,
+      "y": 16.4,
+      "w": 14.3,
+      "tip": {
+       "x": 55.4,
+       "y": 115.4
+      },
+      "style": {
+       "color": "cream",
+       "tbase": 3,
+       "tshape": "straight",
+       "tcurve": 20,
+       "twidth": 15
+      }
+     },
+     "I'm going to roadtrip it out there and maybe pick up some gigs along the way.": {
+      "img": 1,
+      "x": 6,
+      "y": 61.7,
+      "w": 31.6,
+      "tip": {
+       "x": 32.3,
+       "y": 71.6
+      },
+      "style": {
+       "kind": "voice",
+       "color": "white",
+       "border": "shout",
+       "rad": 30,
+       "bstyle": "solid",
+       "tbase": 2,
+       "tcurve": 70
+      }
+     },
+     "Oh gosh! That’s a drive. Will you please get your windshield fixed before you leave??": {
+      "img": 1,
+      "x": 51.4,
+      "y": 75.4,
+      "w": 45.5,
+      "tip": {
+       "x": 74.5,
+       "y": 79
+      },
+      "style": {
+       "bamt": 15,
+       "bstyle": "pointy"
+      }
+     },
+     "How did you…? No. For future potential contract obligations I can't get into details, but it’s in Spokane.": {
+      "img": 0,
+      "x": 8.2,
+      "y": 64.2,
+      "w": 49.6,
+      "tip": {
+       "x": 69.8,
+       "y": 46.2
+      },
+      "style": {
+       "kind": "voice",
+       "color": "white",
+       "rad": 25,
+       "tbase": 3,
+       "tcurve": -60
+      }
+     }
+    }
+   }
+  }
+ }
+}
