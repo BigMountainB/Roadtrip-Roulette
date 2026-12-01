@@ -68,7 +68,7 @@
         const n = ch.nodes[id]; if (n.next) q.push(n.next); for (const b of n.branch || []) q.push(b.to); for (const c of n.choices || []) q.push(c.to); }
       for (const id of order) {
         const n = ch.nodes[id];
-        out.push('### ' + n.title, '');
+        out.push('### ' + n.title, '', '_Image name: `' + ch.id + '-' + id + '` (or `' + ch.id + '-' + id + '-1`, `-2`… for several)_', '');
         const lay = layout[ch.id]?.[id];
         if (lay) out.push('- 🖼 **Layout (mine):** ' + [lay.images ? 'images: ' + lay.images.join(', ') : null, lay.bubbles ? Object.keys(lay.bubbles).length + ' bubble' + (Object.keys(lay.bubbles).length === 1 ? '' : 's') + ' placed' : null].filter(Boolean).join(' · '));
         out.push(...line(ch.id, 'Artwork', artText(n)).map(l => l.replace('- **Artwork:** ', '- 🎨 **Artwork:** ')));
