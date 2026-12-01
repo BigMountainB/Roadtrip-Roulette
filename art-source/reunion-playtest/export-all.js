@@ -65,7 +65,7 @@
       // Panels in reading order: start, then breadth-first through next/choices.
       const order = [], seen = new Set(), q = [ch.start];
       while (q.length) { const id = q.shift(); if (seen.has(id) || !ch.nodes[id]) continue; seen.add(id); order.push(id);
-        const n = ch.nodes[id]; if (n.next) q.push(n.next); for (const c of n.choices || []) q.push(c.to); }
+        const n = ch.nodes[id]; if (n.next) q.push(n.next); for (const b of n.branch || []) q.push(b.to); for (const c of n.choices || []) q.push(c.to); }
       for (const id of order) {
         const n = ch.nodes[id];
         out.push('### ' + n.title, '');
@@ -78,6 +78,7 @@
           out.push(...line(ch.id, 'Player', c.label, { choice: true }).map((l, i) => i ? l : l + (title ? '  → _' + title + '_' : '')));
         }
         if (n.next) out.push('- → _' + (ch.nodes[n.next]?.title || n.next) + '_');
+        for (const b of n.branch || []) out.push('- → _' + (ch.nodes[b.to]?.title || b.to) + '_' + (b.if ? ' (if ' + Object.entries(b.if).map(([k, v]) => k + ' = ' + [].concat(v).join(' or ')).join(', ') + ')' : ' (otherwise)'));
         if (n.end) out.push('- ◼ ' + n.end + (n.nextChapter ? ' (next chapter)' : ''));
         out.push('');
       }

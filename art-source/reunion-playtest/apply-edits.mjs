@@ -195,7 +195,7 @@ export function applyEdits(story, files) {
       // Panels no player can reach any more (their only way in was removed) are left out.
       const seen = new Set(), q = [ch.start];
       while (q.length) { const id = q.shift(); if (seen.has(id) || !ch.nodes[id]) continue; seen.add(id);
-        const n = ch.nodes[id]; if (n.next) q.push(n.next); for (const c of n.choices || []) q.push(c.to); }
+        const n = ch.nodes[id]; if (n.next) q.push(n.next); for (const b of n.branch || []) q.push(b.to); for (const c of n.choices || []) q.push(c.to); }
       for (const id of Object.keys(ch.nodes)) if (!seen.has(id)) { report.notes.push({ chapter: cid, dropped: ch.nodes[id].title }); delete ch.nodes[id]; }
     }
   }

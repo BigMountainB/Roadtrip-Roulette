@@ -845,12 +845,18 @@
       {
        "id": "worry",
        "label": "I will, you worry wart. Thank you. (+3)",
-       "to": "driveSafe"
+       "to": "driveSafe",
+       "set": {
+        "windshield": "mom"
+       }
       },
       {
        "id": "fine",
        "label": "It’s fine, mom! I don’t even notice it anymore. (-3)",
-       "to": "offered"
+       "to": "offered",
+       "set": {
+        "windshield": "self"
+       }
       }
      ],
      "bubbles": {
@@ -955,7 +961,7 @@
      ],
      "art": "brendan",
      "end": "Scene ends.",
-     "nextChapter": "detour",
+     "nextChapter": "bellevue",
      "bubbles": {
       "And drive safe!": {
        "img": 1,
@@ -1010,49 +1016,308 @@
      ],
      "art": "brendan",
      "end": "Scene ends.",
-     "nextChapter": "detour"
+     "nextChapter": "bellevue"
     }
    }
   },
   {
-   "id": "detour",
-   "title": "The first detour",
-   "sub": "A photo becomes a plan.",
-   "start": "fork",
+   "id": "bellevue",
+   "title": "Woods Coffee",
+   "sub": "Some people never left.",
+   "start": "glass",
    "nodes": {
-    "fork": {
-     "title": "Take the scenic route",
+    "glass": {
+     "title": "New glass",
+     "art": "brendan",
+     "style": {
+      "kind": "voice"
+     },
+     "artDesc": "(Optional small panel) A Bellevue auto-glass shop: a technician lifts the cracked windshield out of Brendan’s car while Brendan, coffee-less and hopeful, points down the street.",
      "beats": [
       {
        "speaker": "Scene",
-       "text": "Brendan checks two saved photo spots. One promises a quick stop. The other involves walking."
-      },
-      {
-       "speaker": "Yusen",
-       "text": "Hey, man! It's been a while. Do you have time for a little hike or would you rather grab a quick view from the trestle?"
+       "text": "Bellevue. The glass shop says ninety minutes for a new windshield. Woods Coffee is two blocks away."
       }
      ],
-     "art": "yusen",
-     "artDesc": "Brendan and Grant stand talking to each other in Bellevue city park, while a red shiba and blonde corgski play with each other in the foreground.",
-     "choices": [
+     "branch": [
       {
-       "id": "quick",
-       "label": "The trestle sounds right up my alley today. Got some steps in at work today.",
-       "to": "quick"
+       "if": {
+        "windshield": "mom"
+       },
+       "to": "glassMom"
       },
       {
-       "id": "walk",
-       "label": "Let's take the scenic route. I could use some clarity. Where do you have in mind?",
-       "to": "walk"
+       "to": "glassSelf"
       }
      ]
     },
-    "quick": {
-     "title": "The recognizable spot",
+    "glassMom": {
+     "title": "Mom’s treat",
+     "art": "brendan",
+     "style": {
+      "kind": "text",
+      "color": "white"
+     },
+     "beats": [
+      {
+       "speaker": "Mom",
+       "text": "Got the invoice! Thank you for letting me do this, honey."
+      },
+      {
+       "speaker": "Mom",
+       "text": "Eat something green today."
+      },
+      {
+       "speaker": "Brendan",
+       "text": "Coffee beans are green at first."
+      }
+     ],
+     "next": "woods"
+    },
+    "glassSelf": {
+     "title": "Not noticing it",
+     "art": "brendan",
+     "style": {
+      "kind": "voice"
+     },
+     "beats": [
+      {
+       "speaker": "Scene",
+       "text": "He told Mom he didn’t notice the crack. He noticed it every day. He pays for the windshield himself and doesn’t tell her."
+      }
+     ],
+     "next": "woods"
+    },
+    "woods": {
+     "title": "Woods Coffee",
+     "art": "katie",
+     "style": {
+      "kind": "voice"
+     },
+     "artDesc": "Interior of Woods Coffee in Bellevue: warm wood, big windows, a line at the counter. Brendan, holding a to-go cup, stands talking to his ex, Katie, who is seated at a table with her friend — the friend looks so much like her she could be her sister.",
+     "beats": [
+      {
+       "speaker": "Scene",
+       "text": "He orders a drip coffee and turns around into his past."
+      },
+      {
+       "speaker": "Katie",
+       "text": "Brendan? Wow. Hi."
+      },
+      {
+       "speaker": "Friend",
+       "text": "Wait. Is this *the* Brendan?"
+      },
+      {
+       "speaker": "Katie",
+       "text": "The one and only. Still driving around delivering… things?"
+      }
+     ],
+     "choices": [
+      {
+       "id": "spin",
+       "label": "“Music, mostly. I’m on my way to a show.”",
+       "to": "spin"
+      },
+      {
+       "id": "honest",
+       "label": "“Food, mostly. It keeps the lights on.”",
+       "to": "honest"
+      },
+      {
+       "id": "deflect",
+       "label": "“Things. Exactly. You remembered.”",
+       "to": "deflect"
+      }
+     ]
+    },
+    "spin": {
+     "title": "A show",
+     "art": "katie",
+     "style": {
+      "kind": "voice"
+     },
+     "beats": [
+      {
+       "speaker": "Katie",
+       "text": "A show. Like, a booked show? Where?"
+      },
+      {
+       "speaker": "Brendan",
+       "text": "…Eastern Washington."
+      },
+      {
+       "speaker": "Friend",
+       "text": "That’s half the state."
+      }
+     ],
+     "next": "reunion"
+    },
+    "honest": {
+     "title": "Honest",
+     "art": "katie",
+     "style": {
+      "kind": "voice"
+     },
+     "beats": [
+      {
+       "speaker": "Katie",
+       "text": "Honest. That’s new."
+      },
+      {
+       "speaker": "Brendan",
+       "text": "I’m trying it out."
+      }
+     ],
+     "next": "reunion"
+    },
+    "deflect": {
+     "title": "Same old",
+     "art": "katie",
+     "style": {
+      "kind": "voice"
+     },
+     "beats": [
+      {
+       "speaker": "Katie",
+       "text": "Same old Brendan."
+      },
+      {
+       "speaker": "Scene",
+       "text": "Her friend laughs into her latte."
+      }
+     ],
+     "next": "reunion"
+    },
+    "reunion": {
+     "title": "For people with updates",
+     "art": "katie",
+     "style": {
+      "kind": "voice"
+     },
+     "artDesc": "Close on Katie at the table, smiling sweetly while saying something sharp; her friend winces; Brendan’s grip tightens on his cup.",
+     "beats": [
+      {
+       "speaker": "Katie",
+       "text": "You’re not going to the reunion, are you? Andrew’s posting about it like it’s the moon landing."
+      },
+      {
+       "speaker": "Katie",
+       "text": "Honestly, I’d skip it. Those things are for people with updates."
+      },
+      {
+       "speaker": "Friend",
+       "text": "Katie."
+      },
+      {
+       "speaker": "Katie",
+       "text": "What? I’m saving him a drive."
+      },
+      {
+       "speaker": "Scene",
+       "text": "He wasn’t going to go. Now he has to."
+      }
+     ],
+     "choices": [
+      {
+       "id": "commit",
+       "label": "“Wouldn’t miss it.”",
+       "to": "commit"
+      },
+      {
+       "id": "silent",
+       "label": "Smile. Say nothing. Leave a generous tip.",
+       "to": "silent"
+      }
+     ]
+    },
+    "commit": {
+     "title": "Wouldn’t miss it",
+     "art": "katie",
+     "style": {
+      "kind": "voice"
+     },
+     "beats": [
+      {
+       "speaker": "Katie",
+       "text": "Huh. Okay. See you there, then."
+      },
+      {
+       "speaker": "Scene",
+       "text": "He has no idea what he’s going to show them. He has a week to find out."
+      }
+     ],
+     "end": "Somewhere between the coffee shop and the glass shop, he decides: he’s going, and he’s going to have something to show for it.",
+     "nextChapter": "issaquah"
+    },
+    "silent": {
+     "title": "The generous tip",
+     "art": "brendan",
+     "style": {
+      "kind": "voice"
+     },
+     "beats": [
+      {
+       "speaker": "Scene",
+       "text": "He walks out with his coffee, a new windshield, and a plan he hasn’t told anyone. Including himself."
+      }
+     ],
+     "end": "He’s going to the reunion. And he’s going to have something to show for it.",
+     "nextChapter": "issaquah"
+    }
+   }
+  },
+  {
+   "id": "issaquah",
+   "title": "Trolls or the Point",
+   "sub": "A view, or a very big friend.",
+   "start": "fork",
+   "nodes": {
+    "fork": {
+     "title": "Two kinds of day",
+     "art": "yusen",
+     "style": {
+      "kind": "voice"
+     },
+     "artDesc": "Brendan and Yusen stand talking in an Issaquah park while a red shiba and a blonde corgski play with each other in the foreground. Tiger Mountain rises behind them.",
+     "beats": [
+      {
+       "speaker": "Scene",
+       "text": "Issaquah. Yusen meets him with two dogs and zero plan."
+      },
+      {
+       "speaker": "Yusen",
+       "text": "Hey, man! It’s been a while. Do you have time for a little hike, or would you rather grab some troll photos?"
+      },
+      {
+       "speaker": "Yusen",
+       "text": "There’s a giant wooden troll in the woods. Or Poo Poo Point, if you want to earn it."
+      }
+     ],
+     "choices": [
+      {
+       "id": "troll",
+       "label": "Troll photos. I got some steps in at work today.",
+       "to": "troll"
+      },
+      {
+       "id": "hike",
+       "label": "Let’s hike the Point. I could use some clarity.",
+       "to": "hike"
+      }
+     ]
+    },
+    "troll": {
+     "title": "A very big friend",
+     "art": "yusen",
+     "style": {
+      "kind": "voice"
+     },
+     "artDesc": "In a mossy forest, a towering troll sculpture made of reclaimed wood. Brendan poses awkwardly in its giant open hand while Yusen photographs him; the shiba sniffs the troll’s enormous toe.",
      "beats": [
       {
        "speaker": "Yusen",
-       "text": "You're done working for the day? It's barely 1 PM."
+       "text": "You’re done working for the day? It’s barely 1 PM."
       },
       {
        "speaker": "Brendan",
@@ -1060,415 +1325,200 @@
       },
       {
        "speaker": "Yusen",
-       "text": "Isn't Jeff your boss?"
+       "text": "Isn’t Jeff your boss?"
       },
       {
        "speaker": "Brendan",
-       "text": "Not today"
+       "text": "Not today."
       },
       {
        "speaker": "Scene",
-       "text": "Brendan looks through his camera lens as he takes a photo of the trestle with Bellevue in the background"
+       "text": "The photo is fine. Slightly funny. The troll looks more confident than he does."
       }
      ],
+     "next": "openmic"
+    },
+    "openmic": {
+     "title": "A tip from Yusen",
      "art": "yusen",
-     "artDesc": "Yusen and Brendan stand on one end of the Wilburton trestle overlooking downtown Bellevue on a sunny winter day.",
-     "next": "offer"
-    },
-    "walk": {
-     "title": "Out of frame",
+     "style": {
+      "kind": "voice"
+     },
      "beats": [
       {
        "speaker": "Yusen",
-       "text": "Cougar Falls. It's an easy hike so bring your guitar and let's get a quick lick in."
-      },
-      {
-       "speaker": "Scene",
-       "text": "Brendan and Yusen are standing near the creek below Cougar Falls, Brendan, playing the guitar, and Yusen playing a keyboard on a stand that he packed in. Their luggage is off to the side and a couple other hikers are walking by. Two in particular seem to be enjoying the music."
-      },
-      {
-       "speaker": "Yusen",
-       "text": "Looks like we've got a fanbase building up."
+       "text": "Volition Brewing in North Bend has an open mic tomorrow night. Fifteen minutes up the road."
       },
       {
        "speaker": "Brendan",
-       "text": "I’m enjoying something. Don’t ruin it for me."
-      },
-      {
-       "speaker": "Scene",
-       "text": "At the trailhead, they start talking with someone heading to an open mic that evening."
+       "text": "An open mic. My natural habitat, next to the free water."
       }
      ],
+     "end": "A slightly funny troll photo and an open mic in North Bend. The week could be going worse.",
+     "nextChapter": "northbend"
+    },
+    "hike": {
+     "title": "Switchbacks",
      "art": "yusen",
-     "next": "offer"
-    },
-    "offer": {
-     "title": "A small opportunity",
-     "beats": [
-      {
-       "speaker": "Stranger",
-       "text": "One song. Nothing fancy."
-      },
-      {
-       "speaker": "Brendan",
-       "text": "That’s the name of my current tour."
-      }
-     ],
-     "art": "brendan",
-     "choices": [
-      {
-       "id": "play",
-       "label": "Put me down for one. I could use the rehearsal.",
-       "to": "play"
-      },
-      {
-       "id": "ask",
-       "label": "Can I come listen first?",
-       "to": "listen"
-      },
-      {
-       "id": "photo",
-       "label": "I really just came for a picture.",
-       "to": "photo"
-      }
-     ]
-    },
-    "play": {
-     "title": "A real booking",
-     "beats": [
-      {
-       "speaker": "Yusen",
-       "text": "Now you’re on the road doing music."
-      },
-      {
-       "speaker": "Brendan",
-       "text": "Don’t say it like that. It makes the sandwiches sound dishonest."
-      }
-     ],
-     "art": "brendan",
-     "end": "Tonight: one song in Issaquah.",
-     "nextChapter": "openmic"
-    },
-    "listen": {
-     "title": "An open door",
-     "beats": [
-      {
-       "speaker": "Stranger",
-       "text": "Sure. Bring the guitar anyway."
-      },
-      {
-       "speaker": "Yusen",
-       "text": "Very subtle."
-      },
-      {
-       "speaker": "Brendan",
-       "text": "I respect a trap with parking."
-      }
-     ],
-     "art": "yusen",
-     "end": "Tonight: the open mic in Issaquah. The guitar is coming either way.",
-     "nextChapter": "openmic"
-    },
-    "photo": {
-     "title": "Proof of attendance",
+     "style": {
+      "kind": "voice"
+     },
+     "artDesc": "Brendan, Yusen and the two dogs on a steep forest switchback on Tiger Mountain. Brendan’s guitar is on his back and he looks like he regrets it; Yusen is fresh as a daisy.",
      "beats": [
       {
        "speaker": "Scene",
-       "text": "He has the picture he came for. The invitation is still on his phone."
+       "text": "Two thousand feet of elevation and one honest conversation with his calves."
       },
       {
        "speaker": "Yusen",
-       "text": "Want another one?"
+       "text": "Bring your guitar, I said. It’ll be fun, I said."
       },
       {
        "speaker": "Brendan",
-       "text": "No. I think I’ve documented enough personal growth for one morning."
+       "text": "You did say that. Only you."
       }
      ],
-     "art": "brendan",
-     "end": "He has his picture. The open mic is still tonight, in Issaquah.",
-     "nextChapter": "openmic"
-    }
-   }
-  },
-  {
-   "id": "openmic",
-   "title": "Open mic",
-   "sub": "One song. Nothing fancy.",
-   "start": "signup",
-   "nodes": {
-    "signup": {
-     "title": "The sign-up sheet",
+     "next": "top"
+    },
+    "top": {
+     "title": "The promoter",
      "art": "brendan",
      "style": {
       "kind": "voice"
      },
-     "artDesc": "Evening in a small Issaquah coffeehouse: string lights, mismatched chairs, a tiny corner stage. Brendan, guitar case in hand, leans over a chalkboard sign-up sheet where someone has already written “Guy from the trail.” The host (the stranger from the trailhead) grins beside him. Yusen hovers behind with a keyboard case.",
+     "artDesc": "The grassy launch at Poo Poo Point: paragliders lifting off over the valley and Lake Sammamish. Brendan plays guitar on a rock to catch his breath; a man in a branded windbreaker (the promoter) has stopped to listen, arms crossed, about to uncross them.",
      "beats": [
       {
        "speaker": "Scene",
-       "text": "Issaquah. The open mic is in a coffeehouse that smells like burnt sugar and ambition."
+       "text": "At the top, he plays one song to catch his breath. A man in a windbreaker stops to listen. And stays."
       },
       {
-       "speaker": "Host",
-       "text": "You came! I put you down as “Guy from the trail.” You can fix it."
+       "speaker": "Promoter",
+       "text": "That’s a good voice for a small room. I book small rooms."
       },
       {
-       "speaker": "Yusen",
-       "text": "I brought the keyboard. It was already in the car. It’s always in the car."
+       "speaker": "Promoter",
+       "text": "I’m also about to jump off this mountain. Want to come?"
       }
      ],
      "choices": [
       {
-       "id": "name",
-       "label": "Write “Brendan.” Just Brendan.",
-       "to": "realname"
+       "id": "para",
+       "label": "Tandem paraglider.",
+       "to": "para"
       },
       {
-       "id": "jingle",
-       "label": "Write “The Jingle Guy.”",
-       "to": "jingle"
+       "id": "hang",
+       "label": "Hang glider. Go big.",
+       "to": "hang"
       },
       {
-       "id": "mystery",
-       "label": "Leave it. Mystery is a brand.",
-       "to": "mystery"
+       "id": "ground",
+       "label": "Stay on the ground and hold the dogs.",
+       "to": "ground"
       }
      ]
     },
-    "realname": {
-     "title": "No stage name",
+    "para": {
+     "title": "Three minutes",
      "art": "brendan",
      "style": {
       "kind": "voice"
      },
-     "beats": [
-      {
-       "speaker": "Host",
-       "text": "Bold. No stage name."
-      },
-      {
-       "speaker": "Brendan",
-       "text": "My stage name is also my legal name. It saves on paperwork."
-      }
-     ],
-     "next": "nerves"
-    },
-    "jingle": {
-     "title": "That jingle",
-     "art": "brendan",
-     "style": {
-      "kind": "voice"
-     },
-     "beats": [
-      {
-       "speaker": "Host",
-       "text": "Which jingle?"
-      },
-      {
-       "speaker": "Scene",
-       "text": "Brendan hums four notes."
-      },
-      {
-       "speaker": "Host",
-       "text": "Oh no. That’s been in my head for five years."
-      },
-      {
-       "speaker": "Brendan",
-       "text": "You’re welcome. And I’m sorry."
-      }
-     ],
-     "next": "nerves"
-    },
-    "mystery": {
-     "title": "Guy from the trail",
-     "art": "brendan",
-     "style": {
-      "kind": "voice"
-     },
-     "beats": [
-      {
-       "speaker": "Host",
-       "text": "Guy from the trail, you’re up third."
-      },
-      {
-       "speaker": "Brendan",
-       "text": "I’ve heard good things about him."
-      }
-     ],
-     "next": "nerves"
-    },
-    "nerves": {
-     "title": "Up third",
-     "art": "brendan",
-     "style": {
-      "kind": "voice"
-     },
-     "artDesc": "Brendan waits in the narrow hallway by the restrooms, guitar strapped on, watching a twelve-year-old girl on the tiny stage perform slam poetry with total conviction. The crowd is rapt. His phone glows in his hand.",
+     "artDesc": "Brendan strapped into a tandem paraglider harness high over the green valley, mouth open somewhere between screaming and laughing; the pilot grins behind him.",
      "beats": [
       {
        "speaker": "Scene",
-       "text": "The act before him is a twelve-year-old doing slam poetry about her stepdad’s electric car. She is devastating."
-      },
-      {
-       "speaker": "Yusen",
-       "text": "You look like you’re about to give a eulogy."
+       "text": "For three minutes he isn’t thinking about the reunion. Or Katie."
       },
       {
        "speaker": "Brendan",
-       "text": "For my confidence. It was very young."
+       "text": "I THINK I LEFT MY STOMACH AT THE TOP."
+      },
+      {
+       "speaker": "Promoter",
+       "text": "EVERYBODY DOES. WE MAIL THEM BACK."
       }
      ],
-     "next": "livestream"
+     "next": "gig"
     },
-    "livestream": {
-     "title": "The group chat weighs in",
-     "art": "dan",
-     "style": {
-      "kind": "text",
-      "color": "white"
-     },
-     "artDesc": "Close-up of Brendan’s phone in the hallway light: the crew’s group chat with new messages popping up.",
-     "beats": [
-      {
-       "speaker": "Dan",
-       "text": "Heard you’re “touring.” Livestream or it didn’t happen."
-      },
-      {
-       "speaker": "Jay",
-       "text": "If you’re on camera, no hat. You have a hat face, but not a good one."
-      },
-      {
-       "speaker": "Host",
-       "text": "Guy from the trail! You’re up."
-      }
-     ],
-     "choices": [
-      {
-       "id": "jingle",
-       "label": "Play the jingle. Give them what they know.",
-       "to": "setJingle"
-      },
-      {
-       "id": "new",
-       "label": "Play the new song. The one nobody’s heard.",
-       "to": "setNew"
-      },
-      {
-       "id": "duo",
-       "label": "Wave Yusen up. Keys and guitar.",
-       "to": "setDuo"
-      }
-     ]
-    },
-    "setJingle": {
-     "title": "The singalong",
+    "hang": {
+     "title": "A kite with opinions",
      "art": "brendan",
      "style": {
       "kind": "voice"
      },
-     "artDesc": "Brendan on the tiny stage mid-strum. In the crowd, a man by the espresso machine sings along, eyes closed. The barista sings into a milk pitcher. Phones are up.",
+     "artDesc": "Brendan lying flat on a tandem hang glider beside the pilot, knuckles white on the control bar, the valley tiny below.",
      "beats": [
       {
        "speaker": "Scene",
-       "text": "Four bars in, a man by the espresso machine starts singing along. By the chorus, so is the barista."
+       "text": "The hang glider is a kite with opinions. He holds the bar like it owes him money."
       },
       {
-       "speaker": "Host",
-       "text": "That was the most united this room has ever been."
-      },
-      {
-       "speaker": "Brendan",
-       "text": "Someone once called it a hate-singalong. I’ll take it."
-      }
-     ],
-     "next": "after"
-    },
-    "setNew": {
-     "title": "The one with no name",
-     "art": "brendan",
-     "style": {
-      "kind": "voice"
-     },
-     "artDesc": "Brendan alone in a pool of light, playing quietly. Most of the room is half-listening, but a woman by the window has put her phone face-down and is watching him.",
-     "beats": [
-      {
-       "speaker": "Scene",
-       "text": "Nobody sings along, because nobody knows it. A woman by the window puts her phone down."
-      },
-      {
-       "speaker": "Woman",
-       "text": "What’s that song called?"
+       "speaker": "Promoter",
+       "text": "You’re a natural!"
       },
       {
        "speaker": "Brendan",
-       "text": "It doesn’t have a name yet."
-      },
-      {
-       "speaker": "Woman",
-       "text": "Name it before someone else does."
+       "text": "I’m a natural screamer."
       }
      ],
-     "next": "after"
+     "next": "gig"
     },
-    "setDuo": {
-     "title": "An unplanned duo",
+    "ground": {
+     "title": "Dog duty",
      "art": "yusen",
      "style": {
       "kind": "voice"
      },
-     "artDesc": "Brendan and Yusen crammed onto the tiny stage: Yusen hunched over a keyboard on a wobbly stand, playing with wild expression; Brendan laughing mid-chord. The host taps her watch.",
+     "artDesc": "Brendan holds two leashes at the launch while Yusen, strapped in with the promoter, runs off the edge and lifts into the sky. The corgski looks up at Brendan, disappointed.",
      "beats": [
       {
        "speaker": "Scene",
-       "text": "Yusen plays like the keyboard owes him money. The set is loose, a little chaotic, and twice as long as allowed."
-      },
-      {
-       "speaker": "Host",
-       "text": "Do you two have a name?"
+       "text": "He holds two leashes while Yusen and the promoter run off the mountain. The corgski looks at him like he’s the disappointing one."
       },
       {
        "speaker": "Yusen",
-       "text": "Wilburton Trestle."
+       "text": "WOOOOO!"
       },
       {
        "speaker": "Brendan",
-       "text": "We do not."
+       "text": "Proud of you!"
       }
      ],
-     "next": "after"
+     "next": "gig"
     },
-    "after": {
-     "title": "A cousin in Ellensburg",
+    "gig": {
+     "title": "A booking",
      "art": "brendan",
      "style": {
       "kind": "voice"
      },
-     "artDesc": "Outside the coffeehouse at night. Brendan loads his guitar into his car (the cracked windshield visible under a streetlight) while the host talks, holding up her phone.",
+     "artDesc": "The landing field below Tiger Mountain. The promoter, bundling his wing, hands Brendan a business card; Yusen and the dogs in the background.",
      "beats": [
       {
-       "speaker": "Host",
-       "text": "Hey. My cousin runs Friday nights at a brewery in Ellensburg. Her opener just bailed. Want me to text her?"
+       "speaker": "Promoter",
+       "text": "Volition Brewing, North Bend. Tomorrow night. Thirty minutes. They pay, and the beer’s better than the pay."
       },
       {
        "speaker": "Brendan",
-       "text": "Ellensburg is… on the way, actually."
+       "text": "Is it a real booking?"
       },
       {
-       "speaker": "Yusen",
-       "text": "Everything is on the way if you believe in yourself."
+       "speaker": "Promoter",
+       "text": "It’s a booking. Real is up to you."
       }
      ],
      "choices": [
       {
        "id": "yes",
-       "label": "Yes. Text her.",
+       "label": "“I’ll be there.”",
        "to": "booked"
       },
       {
-       "id": "think",
-       "label": "Let me sleep on it.",
-       "to": "think"
+       "id": "keys",
+       "label": "“Can I bring a friend on keys?”",
+       "to": "keys"
       }
      ]
     },
@@ -1480,391 +1530,34 @@
      },
      "beats": [
       {
-       "speaker": "Host",
-       "text": "Done. Her name’s Dee. She says don’t be late and don’t be sad before nine."
+       "speaker": "Promoter",
+       "text": "Load-in at seven. Don’t be sad before nine."
       },
       {
        "speaker": "Brendan",
-       "text": "Those are my two specialties."
+       "text": "That’s my whole set list."
       }
      ],
-     "end": "He has a gig in Ellensburg on Friday. Technically two gigs, if you count the reunion.",
-     "nextChapter": "trolls"
+     "end": "A real booking. Well, a booking. North Bend, tomorrow night.",
+     "nextChapter": "northbend"
     },
-    "think": {
-     "title": "Sleeping on it",
-     "art": "brendan",
-     "style": {
-      "kind": "voice"
-     },
-     "beats": [
-      {
-       "speaker": "Host",
-       "text": "I’ll send you her number. Decide before she finds someone with a better haircut."
-      },
-      {
-       "speaker": "Scene",
-       "text": "The number arrives before he’s out of the parking lot."
-      }
-     ],
-     "end": "Dee’s number sits in his phone, next to Andrew’s question.",
-     "nextChapter": "trolls"
-    }
-   }
-  },
-  {
-   "id": "trolls",
-   "title": "Trolls or the Point",
-   "sub": "A view, or a very big friend.",
-   "start": "glass",
-   "nodes": {
-    "glass": {
-     "title": "The crack grew",
-     "art": "brendan",
-     "style": {
-      "kind": "voice"
-     },
-     "artDesc": "Morning outside an auto-glass shop in Issaquah. Brendan holds a coffee and squints at his windshield; the crack has a new branch. A technician in a work jacket inspects it with professional pity.",
-     "beats": [
-      {
-       "speaker": "Scene",
-       "text": "Morning. The crack in the windshield has grown a new branch overnight, like it’s also on tour."
-      },
-      {
-       "speaker": "Tech",
-       "text": "I can do it in two hours. Or you can keep it and tell people it’s art."
-      }
-     ],
-     "choices": [
-      {
-       "id": "mom",
-       "label": "Fix it. Send Mom the bill, like she offered.",
-       "to": "fixed"
-      },
-      {
-       "id": "self",
-       "label": "Fix it. Pay for it myself.",
-       "to": "paidSelf"
-      },
-      {
-       "id": "crack",
-       "label": "Not today. It’s a character crack.",
-       "to": "crack"
-      }
-     ]
-    },
-    "fixed": {
-     "title": "Letting her help",
-     "art": "brendan",
-     "style": {
-      "kind": "text",
-      "color": "white"
-     },
-     "artDesc": "Brendan’s phone: a text thread with Mom. A photo of the new windshield, then her replies.",
-     "beats": [
-      {
-       "speaker": "Mom",
-       "text": "Thank you for letting me help. ❤️"
-      },
-      {
-       "speaker": "Mom",
-       "text": "Did you eat breakfast?"
-      },
-      {
-       "speaker": "Brendan",
-       "text": "Define breakfast."
-      },
-      {
-       "speaker": "Mom",
-       "text": "Brendan."
-      }
-     ],
-     "next": "choose"
-    },
-    "paidSelf": {
-     "title": "Paid in full",
-     "art": "brendan",
-     "style": {
-      "kind": "text",
-      "color": "white"
-     },
-     "artDesc": "Brendan’s phone: a text thread with Mom, a photo of the receipt.",
-     "beats": [
-      {
-       "speaker": "Mom",
-       "text": "Brendan. I said I’d pay."
-      },
-      {
-       "speaker": "Brendan",
-       "text": "I know. I wanted to."
-      },
-      {
-       "speaker": "Mom",
-       "text": "Your dad’s going to hear about this."
-      },
-      {
-       "speaker": "Brendan",
-       "text": "Good or bad?"
-      },
-      {
-       "speaker": "Mom",
-       "text": "Yes."
-      }
-     ],
-     "next": "choose"
-    },
-    "crack": {
-     "title": "Character crack",
-     "art": "brendan",
-     "style": {
-      "kind": "voice"
-     },
-     "beats": [
-      {
-       "speaker": "Tech",
-       "text": "It’ll make it over the pass. Probably."
-      },
-      {
-       "speaker": "Brendan",
-       "text": "That’s my favorite kind of probably."
-      }
-     ],
-     "next": "choose"
-    },
-    "choose": {
-     "title": "Two pins on the map",
+    "keys": {
+     "title": "Always in the car",
      "art": "yusen",
      "style": {
-      "kind": "text",
-      "color": "white"
+      "kind": "voice"
      },
-     "artDesc": "Close-up of Brendan’s phone: a map with two saved pins, “Troll” and “Poo Poo Point,” and a text from Yusen sliding in at the top.",
      "beats": [
-      {
-       "speaker": "Scene",
-       "text": "Two saved pins on the map. One is a giant troll in the woods. The other is a mountain with an unfortunate name."
-      },
       {
        "speaker": "Yusen",
-       "text": "Two words: Poo. Poo. Point. Paragliders. Trust me."
+       "text": "I have work tomorrow. But the keyboard’s in your car now. It’s always in somebody’s car."
       },
       {
-       "speaker": "Yusen",
-       "text": "Or the troll. The troll is also correct."
+       "speaker": "Promoter",
+       "text": "Thirty minutes. Load-in at seven."
       }
      ],
-     "choices": [
-      {
-       "id": "troll",
-       "label": "Find the troll.",
-       "to": "troll"
-      },
-      {
-       "id": "point",
-       "label": "Hike Poo Poo Point.",
-       "to": "point"
-      }
-     ]
-    },
-    "troll": {
-     "title": "A very big friend",
-     "art": "brendan",
-     "style": {
-      "kind": "voice"
-     },
-     "artDesc": "In a mossy forest, Brendan stands small beside an enormous troll sculpture made of reclaimed wood, its huge hand resting near him. A kid in a rain jacket tugs his sleeve; the kid’s parents hold out a phone.",
-     "beats": [
-      {
-       "speaker": "Scene",
-       "text": "The troll is made of reclaimed wood and is roughly the size of his student loans."
-      },
-      {
-       "speaker": "Kid",
-       "text": "Are you famous?"
-      },
-      {
-       "speaker": "Brendan",
-       "text": "Regionally."
-      },
-      {
-       "speaker": "Kid",
-       "text": "Can you take a picture of me and the troll? Not you. Just us."
-      }
-     ],
-     "next": "post"
-    },
-    "point": {
-     "title": "Poo Poo Point",
-     "art": "brendan",
-     "style": {
-      "kind": "voice"
-     },
-     "artDesc": "Brendan, red-faced and sweaty, at the grassy launch of Poo Poo Point; paragliders lift off over the green valley and Lake Sammamish. A pilot packing a wing waves at him.",
-     "beats": [
-      {
-       "speaker": "Scene",
-       "text": "Two thousand feet of elevation and one honest conversation with his calves."
-      },
-      {
-       "speaker": "Pilot",
-       "text": "Hey, you’re the open mic guy! You were good. Want to do a tandem?"
-      }
-     ],
-     "choices": [
-      {
-       "id": "fly",
-       "label": "Yes. Absolutely not. Okay, yes.",
-       "to": "fly"
-      },
-      {
-       "id": "ground",
-       "label": "I’ll stay down here and take your picture.",
-       "to": "ground"
-      }
-     ]
-    },
-    "fly": {
-     "title": "Three minutes",
-     "art": "brendan",
-     "style": {
-      "kind": "voice"
-     },
-     "artDesc": "Brendan in a tandem paraglider harness high over the valley, mouth open somewhere between screaming and laughing; the pilot grins behind him.",
-     "beats": [
-      {
-       "speaker": "Scene",
-       "text": "For three minutes he isn’t thinking about the reunion at all."
-      },
-      {
-       "speaker": "Brendan",
-       "text": "I THINK I LEFT MY STOMACH AT THE TOP."
-      },
-      {
-       "speaker": "Pilot",
-       "text": "EVERYBODY DOES. WE MAIL THEM BACK."
-      }
-     ],
-     "next": "post"
-    },
-    "ground": {
-     "title": "The photographer",
-     "art": "brendan",
-     "style": {
-      "kind": "voice"
-     },
-     "beats": [
-      {
-       "speaker": "Scene",
-       "text": "He gets a great shot of a stranger flying. It is, technically, the most adventurous photo on his phone."
-      },
-      {
-       "speaker": "Pilot",
-       "text": "Tag me!"
-      }
-     ],
-     "next": "post"
-    },
-    "post": {
-     "title": "The caption",
-     "art": "brendan",
-     "style": {
-      "kind": "voice"
-     },
-     "artDesc": "Brendan sits on his car’s hood with the phone, thumbs hovering over a blank caption box. His photo of the morning is on screen.",
-     "beats": [
-      {
-       "speaker": "Scene",
-       "text": "He posts the photo. The caption takes longer than the hike."
-      }
-     ],
-     "choices": [
-      {
-       "id": "road",
-       "label": "“On the road again.”",
-       "to": "postRoad"
-      },
-      {
-       "id": "friend",
-       "label": "“Made a friend.”",
-       "to": "postFriend"
-      },
-      {
-       "id": "none",
-       "label": "No caption. Let the photo talk.",
-       "to": "postNone"
-      }
-     ]
-    },
-    "postRoad": {
-     "title": "On the road again",
-     "art": "jay",
-     "style": {
-      "kind": "text",
-      "color": "white"
-     },
-     "beats": [
-      {
-       "speaker": "Jay",
-       "text": "Decent shirt. Finally."
-      },
-      {
-       "speaker": "Dan",
-       "text": "Willie Nelson’s lawyers have been notified."
-      },
-      {
-       "speaker": "Scene",
-       "text": "Sarah liked your photo."
-      }
-     ],
-     "end": "Next stop: North Bend. The post is doing better than he is.",
-     "nextChapter": "northbend"
-    },
-    "postFriend": {
-     "title": "Made a friend",
-     "art": "dan",
-     "style": {
-      "kind": "text",
-      "color": "white"
-     },
-     "beats": [
-      {
-       "speaker": "Dan",
-       "text": "Is that a friend or your landlord?"
-      },
-      {
-       "speaker": "Andrew",
-       "text": "Bring him to the reunion. He has more presence than you."
-      },
-      {
-       "speaker": "Scene",
-       "text": "Sarah liked your photo."
-      }
-     ],
-     "end": "Next stop: North Bend. The post is doing better than he is.",
-     "nextChapter": "northbend"
-    },
-    "postNone": {
-     "title": "No caption",
-     "art": "andrew",
-     "style": {
-      "kind": "text",
-      "color": "white"
-     },
-     "beats": [
-      {
-       "speaker": "Andrew",
-       "text": "Mysterious. Is this a cry for help or a vibe?"
-      },
-      {
-       "speaker": "Brendan",
-       "text": "Yes."
-      },
-      {
-       "speaker": "Scene",
-       "text": "Sarah liked your photo."
-      }
-     ],
-     "end": "Next stop: North Bend. The post is doing better than he is.",
+     "end": "A real booking. Well, a booking. North Bend, tomorrow night — and a keyboard he doesn’t know how to play.",
      "nextChapter": "northbend"
     }
    }
@@ -1872,121 +1565,20 @@
   {
    "id": "northbend",
    "title": "Pie or the ledge",
-   "sub": "North Bend wants its picture taken.",
-   "start": "exit",
+   "sub": "North Bend, before the show.",
+   "start": "where",
    "nodes": {
-    "exit": {
-     "title": "North Bend",
-     "art": "brendan",
-     "style": {
-      "kind": "text",
-      "color": "white"
-     },
-     "artDesc": "Brendan’s car on the I-90 exit into North Bend, Mount Si looming huge and dark over the little town. Inset: his phone lights up with a text from Dad.",
-     "beats": [
-      {
-       "speaker": "Scene",
-       "text": "North Bend. Mount Si looms over town like a dad reading a report card."
-      },
-      {
-       "speaker": "Dad",
-       "text": "Your mother says you’re playing music in coffee shops."
-      }
-     ],
-     "choices": [
-      {
-       "id": "lie",
-       "label": "“Paid gigs, Dad.”",
-       "to": "dadLie"
-      },
-      {
-       "id": "true",
-       "label": "“Just one. It went well.”",
-       "to": "dadTrue"
-      },
-      {
-       "id": "read",
-       "label": "Leave it on read.",
-       "to": "dadRead"
-      }
-     ]
-    },
-    "dadLie": {
-     "title": "Industry standard",
-     "art": "brendan",
-     "style": {
-      "kind": "text",
-      "color": "white"
-     },
-     "beats": [
-      {
-       "speaker": "Dad",
-       "text": "How much?"
-      },
-      {
-       "speaker": "Brendan",
-       "text": "Industry standard."
-      },
-      {
-       "speaker": "Dad",
-       "text": "So nothing."
-      },
-      {
-       "speaker": "Dad",
-       "text": "Watch the pass. There’s snow tonight."
-      }
-     ],
-     "next": "where"
-    },
-    "dadTrue": {
-     "title": "Four times",
-     "art": "brendan",
-     "style": {
-      "kind": "text",
-      "color": "white"
-     },
-     "beats": [
-      {
-       "speaker": "Dad",
-       "text": "Good. Proud of you."
-      },
-      {
-       "speaker": "Scene",
-       "text": "He reads it four times. Then a fifth, to be sure it’s not autocorrect."
-      }
-     ],
-     "next": "where"
-    },
-    "dadRead": {
-     "title": "On read",
-     "art": "brendan",
-     "style": {
-      "kind": "text",
-      "color": "white"
-     },
-     "beats": [
-      {
-       "speaker": "Scene",
-       "text": "The read receipt sits there like a parking ticket."
-      },
-      {
-       "speaker": "Dad",
-       "text": "I can see that you read it."
-      }
-     ],
-     "next": "where"
-    },
     "where": {
-     "title": "Pie or the ledge",
+     "title": "A free afternoon",
      "art": "brendan",
      "style": {
       "kind": "voice"
      },
-     "artDesc": "Brendan at a gas pump in North Bend, looking between a sign for a classic retro diner (“World-famous cherry pie”) and the road toward Rattlesnake Lake and the mountains.",
+     "artDesc": "Brendan at a North Bend gas pump, Mount Si looming over the little town; he looks between a retro diner sign promising cherry pie and the road toward Rattlesnake Lake.",
      "beats": [
       {
        "speaker": "Scene",
-       "text": "Two famous things within ten minutes: the diner from a cult TV show, and a cliff with a parking lot."
+       "text": "North Bend. Mount Si looms over town like a dad reading a report card. The show is tonight at Volition. He has an afternoon."
       }
      ],
      "choices": [
@@ -1997,7 +1589,7 @@
       },
       {
        "id": "ledge",
-       "label": "Rattlesnake Ledge. Earn the view.",
+       "label": "Rattlesnake Ledge. Earn the view, bring the guitar.",
        "to": "ledge"
       }
      ]
@@ -2008,7 +1600,7 @@
      "style": {
       "kind": "voice"
      },
-     "artDesc": "A retro diner booth: Brendan photographs a slice of cherry pie and a cup of black coffee like it’s evidence. A waitress with a coffee pot watches, unimpressed. A trucker in the next booth leans over.",
+     "artDesc": "A retro diner booth: Brendan photographs a slice of cherry pie and a cup of black coffee like evidence. A waitress with a coffee pot watches, unimpressed. In the next booth, a young couple admires a brand-new engagement ring.",
      "beats": [
       {
        "speaker": "Scene",
@@ -2019,60 +1611,46 @@
        "text": "You’re the third guy today to photograph that pie like it’s a crime scene."
       },
       {
-       "speaker": "Trucker",
-       "text": "That your guitar in the car? My daughter’s getting married next month. The band quit."
-      }
-     ],
-     "choices": [
-      {
-       "id": "number",
-       "label": "Give me your number. No promises.",
-       "to": "dinerNumber"
-      },
-      {
-       "id": "busy",
-       "label": "I’m sort of booked through the weekend.",
-       "to": "dinerBusy"
-      }
-     ]
-    },
-    "dinerNumber": {
-     "title": "Father of the bride",
-     "art": "brendan",
-     "style": {
-      "kind": "voice"
-     },
-     "beats": [
-      {
-       "speaker": "Trucker",
-       "text": "She likes the old stuff. And that one jingle, for some reason."
-      },
-      {
-       "speaker": "Brendan",
-       "text": "Everyone says “for some reason.”"
-      }
-     ],
-     "end": "A wedding gig, maybe. He’s collecting maybes like truck-stop magnets.",
-     "nextChapter": "ellensburg"
-    },
-    "dinerBusy": {
-     "title": "Booked",
-     "art": "brendan",
-     "style": {
-      "kind": "voice"
-     },
-     "beats": [
-      {
-       "speaker": "Trucker",
-       "text": "Booked. Good for you."
+       "speaker": "Waitress",
+       "text": "That a guitar? Play us one and the pie’s on the house."
       },
       {
        "speaker": "Scene",
-       "text": "The trucker pays for his pie on the way out. He doesn’t find out until he asks for the check."
+       "text": "He plays one song for one slice. The couple in the next booth stop looking at the ring."
       }
      ],
-     "end": "Somebody bought a stranger pie because he looked like a working musician. He’ll take it.",
-     "nextChapter": "ellensburg"
+     "next": "coupleDiner"
+    },
+    "coupleDiner": {
+     "title": "Engaged an hour ago",
+     "art": "brendan",
+     "style": {
+      "kind": "voice"
+     },
+     "artDesc": "The young couple slides into Brendan’s booth, beaming; she still has trail dust on her knees.",
+     "beats": [
+      {
+       "speaker": "Fiancé",
+       "text": "She asked me. On Rattlesnake Ledge. An hour ago. I cried."
+      },
+      {
+       "speaker": "Fiancée",
+       "text": "We love your style. Like, a lot. Would you play a few songs at our wedding?"
+      },
+      {
+       "speaker": "Brendan",
+       "text": "Sure. When is it?"
+      },
+      {
+       "speaker": "Fiancée",
+       "text": "Tomorrow. It’s a shotgun wedding at Swiftwater, in Cle Elum. Small. Kind of expensive. Don’t ask."
+      },
+      {
+       "speaker": "Brendan",
+       "text": "I never ask about money. It’s my least favorite subject."
+      }
+     ],
+     "next": "volition"
     },
     "ledge": {
      "title": "Rattlesnake Ledge",
@@ -2080,56 +1658,177 @@
      "style": {
       "kind": "voice"
      },
-     "artDesc": "Rattlesnake Ledge: a rocky cliff high above the bright blue-green Rattlesnake Lake. A young man hides a ring box behind his back and frantically whispers to Brendan, who has a guitar on his back.",
+     "artDesc": "Brendan sits playing guitar on Rattlesnake Ledge, the blue-green lake far below. In the background, a young woman kneels, proposing to a young man who is already crying.",
      "beats": [
       {
        "speaker": "Scene",
-       "text": "The ledge is a cliff with a view and a strong cell signal. Someone is about to propose."
+       "text": "The ledge is a cliff with a view and a strong cell signal. He plays to nobody in particular."
       },
       {
-       "speaker": "Boyfriend",
-       "text": "Can you take our picture? I’m going to propose. Don’t make it weird."
+       "speaker": "Scene",
+       "text": "Behind him, a woman gets down on one knee. Her boyfriend starts crying before she finishes the question."
       }
      ],
-     "choices": [
-      {
-       "id": "play",
-       "label": "Play something while he asks.",
-       "to": "ledgePlay"
-      },
-      {
-       "id": "photo",
-       "label": "Just take the picture.",
-       "to": "ledgePhoto"
-      }
-     ]
+     "next": "coupleLedge"
     },
-    "ledgePlay": {
+    "coupleLedge": {
      "title": "The soundtrack",
      "art": "brendan",
      "style": {
       "kind": "voice"
      },
-     "artDesc": "On the ledge, the young man is down on one knee; his girlfriend has both hands over her mouth; Brendan plays guitar off to the side, the lake glittering far below.",
+     "artDesc": "Brendan chats with the newly engaged couple, holding hands and beaming, with cliff views and the lake in the background.",
      "beats": [
       {
-       "speaker": "Scene",
-       "text": "He plays the opening of the song with no name. She says yes before the chorus."
+       "speaker": "Fiancé",
+       "text": "Dude. That song. That was our moment."
       },
       {
        "speaker": "Fiancée",
-       "text": "Wait. You have to play our wedding. That song. I don’t care what it’s called."
+       "text": "We love your style. Would you play a few songs at our wedding?"
       },
       {
        "speaker": "Brendan",
-       "text": "Neither do I, apparently."
+       "text": "Sure. When is it?"
+      },
+      {
+       "speaker": "Fiancée",
+       "text": "Tomorrow. It’s a shotgun wedding at Swiftwater, in Cle Elum. Small. Kind of expensive. Don’t ask."
+      },
+      {
+       "speaker": "Brendan",
+       "text": "I never ask about money. It’s my least favorite subject."
       }
      ],
-     "end": "A wedding gig, maybe. The song with no name has its first fan.",
-     "nextChapter": "ellensburg"
+     "next": "volition"
     },
-    "ledgePhoto": {
-     "title": "The photographer, again",
+    "volition": {
+     "title": "Volition",
+     "art": "brendan",
+     "style": {
+      "kind": "voice"
+     },
+     "artDesc": "Volition Brewing in North Bend at night: a cozy taproom and a small stage under string lights. Brendan plays; at the soundboard in the back, a woman with a pencil behind her ear (Abbie) is the only one watching him instead of her phone. The engaged couple cheers in the front row.",
+     "beats": [
+      {
+       "speaker": "Scene",
+       "text": "Volition Brewing. Thirty minutes, a full room, and a sound person who actually listens."
+      },
+      {
+       "speaker": "Scene",
+       "text": "The engaged couple is in the front row, shouting requests for songs he doesn’t know."
+      }
+     ],
+     "next": "abbie"
+    },
+    "abbie": {
+     "title": "Abbie",
+     "art": "brendan",
+     "style": {
+      "kind": "voice"
+     },
+     "artDesc": "After the set, at the bar: Abbie (warm, sharp-eyed, flannel shirt, pencil behind her ear) hands Brendan a beer. He’s sweaty and grinning; she’s amused.",
+     "beats": [
+      {
+       "speaker": "Abbie",
+       "text": "You rushed the bridge on the second song."
+      },
+      {
+       "speaker": "Brendan",
+       "text": "You noticed the bridge?"
+      },
+      {
+       "speaker": "Abbie",
+       "text": "I notice everything. It’s my job. I’m Abbie."
+      },
+      {
+       "speaker": "Brendan",
+       "text": "Brendan. I’m… on tour."
+      },
+      {
+       "speaker": "Abbie",
+       "text": "In that car?"
+      }
+     ],
+     "choices": [
+      {
+       "id": "exclusive",
+       "label": "“It’s a very exclusive tour.”",
+       "to": "exclusive"
+      },
+      {
+       "id": "truth",
+       "label": "“It’s me and a delivery app. But the music’s real.”",
+       "to": "truth"
+      },
+      {
+       "id": "harmony",
+       "label": "Ask her to sing harmony on the encore.",
+       "to": "harmony"
+      }
+     ]
+    },
+    "exclusive": {
+     "title": "Exclusive",
+     "art": "brendan",
+     "style": {
+      "kind": "voice"
+     },
+     "beats": [
+      {
+       "speaker": "Abbie",
+       "text": "I can tell. The audience is mostly you."
+      },
+      {
+       "speaker": "Brendan",
+       "text": "And now you."
+      }
+     ],
+     "next": "night"
+    },
+    "truth": {
+     "title": "The first true thing",
+     "art": "brendan",
+     "style": {
+      "kind": "voice"
+     },
+     "beats": [
+      {
+       "speaker": "Abbie",
+       "text": "That’s the first true thing anyone’s said to me tonight."
+      },
+      {
+       "speaker": "Scene",
+       "text": "She clinks his glass."
+      }
+     ],
+     "next": "night"
+    },
+    "harmony": {
+     "title": "The encore",
+     "art": "brendan",
+     "style": {
+      "kind": "voice"
+     },
+     "artDesc": "Abbie leans into Brendan’s mic from the side of the stage, singing harmony; the room has gone quiet and happy.",
+     "beats": [
+      {
+       "speaker": "Scene",
+       "text": "She sings harmony from the side of the stage. It’s better than it has any right to be for two strangers."
+      },
+      {
+       "speaker": "Abbie",
+       "text": "Don’t make it weird."
+      },
+      {
+       "speaker": "Brendan",
+       "text": "I would never."
+      }
+     ],
+     "next": "night"
+    },
+    "night": {
+     "title": "No number",
      "art": "brendan",
      "style": {
       "kind": "voice"
@@ -2137,273 +1836,465 @@
      "beats": [
       {
        "speaker": "Scene",
-       "text": "He takes forty-one photos in burst mode. One is perfect. She says yes."
+       "text": "She has gear to tear down. He has a wedding to play in Cle Elum. Neither of them asks for a number, which he’ll regret in about nine minutes."
+      }
+     ],
+     "end": "Tomorrow: a shotgun wedding at Swiftwater. Tonight: wondering if he’ll ever see Abbie again.",
+     "nextChapter": "cleelum"
+    }
+   }
+  },
+  {
+   "id": "cleelum",
+   "title": "Swiftwater",
+   "sub": "A shotgun wedding in Cle Elum.",
+   "start": "arrive",
+   "nodes": {
+    "arrive": {
+     "title": "The venue",
+     "art": "brendan",
+     "style": {
+      "kind": "voice"
+     },
+     "artDesc": "Swiftwater Cellars in Cle Elum: a stone-and-timber lodge with mountain views and a small, polished wedding on the lawn. Brendan, in his one decent shirt, carries his guitar past a florist.",
+     "beats": [
+      {
+       "speaker": "Scene",
+       "text": "Swiftwater. The wedding is small, yet somewhat expensive. The flowers alone cost more than his car."
       },
       {
        "speaker": "Fiancée",
-       "text": "Send me those! What’s your handle?"
+       "text": "You came! You’re on before the vows and after the cake."
       }
      ],
-     "end": "Two strangers will frame a photo he took. That has to count for something.",
+     "next": "play"
+    },
+    "play": {
+     "title": "Somebody’s filming",
+     "art": "brendan",
+     "style": {
+      "kind": "voice"
+     },
+     "artDesc": "Brendan plays beside the couple’s first dance; guests are starting to join them on the floor, and one guest up front is filming on a phone.",
+     "beats": [
+      {
+       "speaker": "Scene",
+       "text": "He plays three songs. During the second, the couple’s first dance turns into the whole room’s first dance."
+      },
+      {
+       "speaker": "Scene",
+       "text": "A guest films all of it. By tomorrow, so will a lot of people."
+      }
+     ],
+     "next": "shelby"
+    },
+    "shelby": {
+     "title": "Of all the weddings",
+     "art": "shelby",
+     "style": {
+      "kind": "voice"
+     },
+     "artDesc": "Dusk at the winery bar: Shelby, wine glass in hand and laughing a little too loudly, leans on the bar beside Brendan.",
+     "beats": [
+      {
+       "speaker": "Shelby",
+       "text": "Brendan?! No way. Of all the weddings."
+      },
+      {
+       "speaker": "Brendan",
+       "text": "Shelby. What are you doing here?"
+      },
+      {
+       "speaker": "Shelby",
+       "text": "Bride’s family friend. I’m the cautionary tale. Recently divorced."
+      },
+      {
+       "speaker": "Shelby",
+       "text": "Remember the summer after graduation? We thought we’d all be famous by twenty-five."
+      },
+      {
+       "speaker": "Brendan",
+       "text": "I’m on schedule. Just running a little late."
+      },
+      {
+       "speaker": "Scene",
+       "text": "She’s a couple of glasses in, and it shows. Still, it gets him thinking. About who he used to be. And whether Abbie is doing sound somewhere tonight."
+      }
+     ],
+     "next": "ask"
+    },
+    "ask": {
+     "title": "Lunch?",
+     "art": "shelby",
+     "style": {
+      "kind": "voice"
+     },
+     "beats": [
+      {
+       "speaker": "Shelby",
+       "text": "You’re driving through Ellensburg tomorrow, right? Let’s get lunch. For old times."
+      }
+     ],
+     "choices": [
+      {
+       "id": "no",
+       "label": "“No. I’ve got somewhere to be.” (Abbie ♥)",
+       "to": "no",
+       "set": {
+        "shelbyLunch": "no"
+       }
+      },
+      {
+       "id": "maybe",
+       "label": "“Let me pencil it in.” (Shelby +1)",
+       "to": "maybe",
+       "set": {
+        "shelbyLunch": "maybe"
+       }
+      },
+      {
+       "id": "yes",
+       "label": "“Yes. It’s a date. Lunch, I mean.” (Shelby +3, but don’t stand her up)",
+       "to": "yes",
+       "set": {
+        "shelbyLunch": "yes"
+       }
+      }
+     ]
+    },
+    "no": {
+     "title": "Somewhere to be",
+     "art": "shelby",
+     "style": {
+      "kind": "voice"
+     },
+     "beats": [
+      {
+       "speaker": "Shelby",
+       "text": "Somewhere to be. Look at you."
+      },
+      {
+       "speaker": "Scene",
+       "text": "He doesn’t say where. He doesn’t know where. He just knows who."
+      }
+     ],
+     "end": "The wedding video is already climbing. He watches the view count more than the road.",
+     "nextChapter": "ellensburg"
+    },
+    "maybe": {
+     "title": "Penciled in",
+     "art": "shelby",
+     "style": {
+      "kind": "voice"
+     },
+     "beats": [
+      {
+       "speaker": "Shelby",
+       "text": "Penciled. Very professional."
+      },
+      {
+       "speaker": "Brendan",
+       "text": "I have a very busy pencil."
+      }
+     ],
+     "end": "The wedding video is already climbing. He watches the view count more than the road.",
+     "nextChapter": "ellensburg"
+    },
+    "yes": {
+     "title": "It’s a date",
+     "art": "shelby",
+     "style": {
+      "kind": "voice"
+     },
+     "beats": [
+      {
+       "speaker": "Shelby",
+       "text": "Don’t you dare stand me up."
+      },
+      {
+       "speaker": "Brendan",
+       "text": "I would never."
+      }
+     ],
+     "end": "The wedding video is already climbing. He watches the view count more than the road.",
      "nextChapter": "ellensburg"
     }
    }
   },
   {
    "id": "ellensburg",
-   "title": "The opener",
-   "sub": "Ellensburg books him. Sort of.",
-   "start": "pass",
+   "title": "Lunch plans",
+   "sub": "Ellensburg decides.",
+   "start": "video",
    "nodes": {
-    "pass": {
-     "title": "The pass",
-     "art": "brendan",
-     "style": {
-      "kind": "voice"
-     },
-     "artDesc": "Brendan’s car crossing Snoqualmie Pass at dusk in light snow, headlights on, wipers mid-swipe. Through the windshield we see him singing to himself.",
-     "beats": [
-      {
-       "speaker": "Scene",
-       "text": "Snoqualmie Pass. Snow. The wipers keep time at ninety-two beats per minute."
-      },
-      {
-       "speaker": "Scene",
-       "text": "He writes a whole verse between Cle Elum and the Ellensburg exit. Most of it is about the wipers."
-      }
-     ],
-     "next": "dee"
-    },
-    "dee": {
-     "title": "Dee",
-     "art": "brendan",
-     "style": {
-      "kind": "text",
-      "color": "white"
-     },
-     "artDesc": "Brendan’s phone propped on the dash in a gas-station lot in Ellensburg: a text thread with “Dee (brewery).”",
-     "beats": [
-      {
-       "speaker": "Dee",
-       "text": "You’re the opener? Thirty minutes. We pay in cash and beer. Mostly beer."
-      },
-      {
-       "speaker": "Dee",
-       "text": "Room’s half college kids, half ranchers. Read the room."
-      }
-     ],
-     "choices": [
-      {
-       "id": "in",
-       "label": "“I’m in. See you at 8.”",
-       "to": "brewery"
-      },
-      {
-       "id": "cash",
-       "label": "“What’s the cash-to-beer ratio?”",
-       "to": "ratio"
-      }
-     ]
-    },
-    "ratio": {
-     "title": "The ratio",
-     "art": "brendan",
-     "style": {
-      "kind": "text",
-      "color": "white"
-     },
-     "beats": [
-      {
-       "speaker": "Dee",
-       "text": "Sixty bucks and a growler."
-      },
-      {
-       "speaker": "Brendan",
-       "text": "That’s more than my last three gigs combined."
-      },
-      {
-       "speaker": "Dee",
-       "text": "That’s sad. See you at 8."
-      }
-     ],
-     "next": "brewery"
-    },
-    "brewery": {
-     "title": "Read the room",
-     "art": "brendan",
-     "style": {
-      "kind": "voice"
-     },
-     "artDesc": "A warm Ellensburg brewery taproom with a tiny stage: college students in hoodies at one table, ranchers in work jackets and cowboy hats at another. Dee, behind the bar, points Brendan to the stage.",
-     "beats": [
-      {
-       "speaker": "Scene",
-       "text": "Half the room is college kids. The other half came in from a ranch and has opinions."
-      },
-      {
-       "speaker": "Dee",
-       "text": "Don’t play anything sad before nine."
-      },
-      {
-       "speaker": "Rancher",
-       "text": "You know any real songs?"
-      }
-     ],
-     "choices": [
-      {
-       "id": "jingle",
-       "label": "Open with the jingle.",
-       "to": "openJingle"
-      },
-      {
-       "id": "cover",
-       "label": "Open with a classic everyone knows.",
-       "to": "openCover"
-      },
-      {
-       "id": "new",
-       "label": "Open with the new song.",
-       "to": "openNew"
-      }
-     ]
-    },
-    "openJingle": {
-     "title": "Common ground",
-     "art": "brendan",
-     "style": {
-      "kind": "voice"
-     },
-     "artDesc": "On stage, Brendan grins as the whole taproom sings: a college kid and a big rancher clink glasses mid-chorus.",
-     "beats": [
-      {
-       "speaker": "Scene",
-       "text": "The college kids know it from their childhood. The ranchers know it from the radio. For one chorus, Ellensburg is united."
-      },
-      {
-       "speaker": "Rancher",
-       "text": "Dang it. That’s been stuck in my head since my divorce."
-      }
-     ],
-     "next": "video"
-    },
-    "openCover": {
-     "title": "A real song",
-     "art": "brendan",
-     "style": {
-      "kind": "voice"
-     },
-     "artDesc": "Brendan on stage, eyes closed, playing an old classic; ranchers nod along, a rancher tips his hat.",
-     "beats": [
-      {
-       "speaker": "Scene",
-       "text": "He plays an old song everyone’s dad loved. The ranchers nod. A college kid asks who wrote it."
-      },
-      {
-       "speaker": "Rancher",
-       "text": "Now that’s a real song."
-      }
-     ],
-     "next": "video"
-    },
-    "openNew": {
-     "title": "Before nine",
-     "art": "brendan",
-     "style": {
-      "kind": "voice"
-     },
-     "artDesc": "Brendan on stage mid-song; the clock above the bar reads 8:52. Dee shoots him a warning look; the room has gone quiet and listening.",
-     "beats": [
-      {
-       "speaker": "Scene",
-       "text": "It’s sad, and it’s 8:52. Dee gives him a look. The room goes quiet anyway, the good kind of quiet."
-      },
-      {
-       "speaker": "Dee",
-       "text": "Eight minutes early. I’ll allow it."
-      }
-     ],
-     "next": "video"
-    },
     "video": {
-     "title": "Someone posted it",
+     "title": "Four hundred thousand",
      "art": "andrew",
      "style": {
       "kind": "text",
       "color": "white"
      },
-     "artDesc": "Late night: Brendan’s phone blowing up with the crew’s group chat; a shared video thumbnail shows him on the brewery stage.",
+     "artDesc": "Morning in an Ellensburg motel parking lot: Brendan’s phone exploding with notifications; the wedding video’s view count is enormous.",
      "beats": [
       {
        "speaker": "Scene",
-       "text": "A student posts a video of the set. By midnight it has more views than Ellensburg has people."
-      },
-      {
-       "speaker": "Andrew",
-       "text": "Is this you?? In ELLENSBURG??"
-      },
-      {
-       "speaker": "Andrew",
-       "text": "Please tell me nobody there knows where the reunion is."
-      },
-      {
-       "speaker": "Dan",
-       "text": "He’s an Ellensburg celebrity now. Ellensburg."
+       "text": "Ellensburg. The wedding video has four hundred thousand views. Most comments are about the first dance. One is about his shirt."
       },
       {
        "speaker": "Jay",
-       "text": "The shirt is working. I’d like credit."
+       "text": "That’s my shirt advice working."
+      },
+      {
+       "speaker": "Andrew",
+       "text": "Is that you?? Please tell me nobody at that wedding knows where the reunion is."
+      },
+      {
+       "speaker": "Dan",
+       "text": "Our boy’s a wedding singer. A viral wedding singer."
+      }
+     ],
+     "next": "abbie"
+    },
+    "abbie": {
+     "title": "The van",
+     "art": "brendan",
+     "style": {
+      "kind": "voice"
+     },
+     "artDesc": "Downtown Ellensburg: Brendan, coffee in hand, does a double take — Abbie is unloading heavy speakers from a beat-up van outside a venue.",
+     "beats": [
+      {
+       "speaker": "Scene",
+       "text": "He’s getting coffee downtown when he sees a van unloading speakers outside a venue. And the woman lifting the heaviest one."
+      },
+      {
+       "speaker": "Abbie",
+       "text": "Wedding singer! You’re internet famous now."
+      },
+      {
+       "speaker": "Brendan",
+       "text": "Abbie. You’re… here."
+      },
+      {
+       "speaker": "Abbie",
+       "text": "Doing sound for a show this weekend. I follow the gear. You?"
+      },
+      {
+       "speaker": "Brendan",
+       "text": "I follow… the road."
+      },
+      {
+       "speaker": "Abbie",
+       "text": "Help me load in and I’ll buy you lunch."
+      }
+     ],
+     "branch": [
+      {
+       "if": {
+        "shelbyLunch": "yes"
+       },
+       "to": "planYes"
+      },
+      {
+       "if": {
+        "shelbyLunch": "maybe"
+       },
+       "to": "planMaybe"
+      },
+      {
+       "to": "planNo"
+      }
+     ]
+    },
+    "planYes": {
+     "title": "Noon",
+     "art": "shelby",
+     "style": {
+      "kind": "text",
+      "color": "white"
+     },
+     "artDesc": "Brendan holding one end of a speaker, reading a text from Shelby; Abbie holds the other end, waiting.",
+     "beats": [
+      {
+       "speaker": "Shelby",
+       "text": "Noon! Don’t be late 😘"
+      },
+      {
+       "speaker": "Scene",
+       "text": "Lunch. He promised Shelby lunch. Abbie is holding the other end of a speaker."
       }
      ],
      "choices": [
       {
-       "id": "secret",
-       "label": "“Your secret’s safe. Probably.”",
-       "to": "safe"
+       "id": "keep",
+       "label": "Keep the date with Shelby. (Shelby +3)",
+       "to": "yesKeep",
+       "set": {
+        "shelby": "kept"
+       }
       },
       {
-       "id": "flex",
-       "label": "“Opening act. They want me back.”",
-       "to": "flex"
+       "id": "skip",
+       "label": "Stay with Abbie. Text Shelby you can’t make it. (Shelby −6)",
+       "to": "yesSkip",
+       "set": {
+        "shelby": "stoodUp"
+       }
       }
      ]
     },
-    "safe": {
-     "title": "Probably",
-     "art": "andrew",
+    "planMaybe": {
+     "title": "Still penciled?",
+     "art": "shelby",
      "style": {
       "kind": "text",
       "color": "white"
      },
      "beats": [
       {
-       "speaker": "Andrew",
-       "text": "PROBABLY??"
-      },
-      {
-       "speaker": "Brendan",
-       "text": "It’s my favorite kind."
+       "speaker": "Shelby",
+       "text": "Still penciled in? 🙂"
       }
      ],
-     "end": "Sixty dollars, a growler, and a video he hasn’t watched yet. Next stop: Vantage."
+     "choices": [
+      {
+       "id": "ink",
+       "label": "Ink it. Meet Shelby. (Shelby +1)",
+       "to": "maybeKeep",
+       "set": {
+        "shelby": "kept"
+       }
+      },
+      {
+       "id": "erase",
+       "label": "Erase it. Lunch with Abbie. (Shelby −1)",
+       "to": "maybeSkip",
+       "set": {
+        "shelby": "passed"
+       }
+      }
+     ]
     },
-    "flex": {
-     "title": "They want him back",
-     "art": "dan",
+    "planNo": {
+     "title": "No pencil",
+     "art": "brendan",
+     "style": {
+      "kind": "voice"
+     },
+     "beats": [
+      {
+       "speaker": "Scene",
+       "text": "No plans. No pencil. Just a van full of speakers and someone who noticed the bridge."
+      },
+      {
+       "speaker": "Abbie",
+       "text": "So? Lunch?"
+      }
+     ],
+     "choices": [
+      {
+       "id": "lunch",
+       "label": "“Lunch.” (Abbie ♥)",
+       "to": "noAbbie",
+       "set": {
+        "shelby": "declined"
+       }
+      }
+     ]
+    },
+    "yesKeep": {
+     "title": "Old times",
+     "art": "shelby",
+     "style": {
+      "kind": "voice"
+     },
+     "artDesc": "A diner booth in Ellensburg: Shelby and Brendan laughing over lunch; through the window, a van pulls away.",
+     "beats": [
+      {
+       "speaker": "Abbie",
+       "text": "Go. I’ll be around. Probably."
+      },
+      {
+       "speaker": "Scene",
+       "text": "Lunch with Shelby is fun, and a little sad. She says she’ll put in a good word for him at the reunion."
+      }
+     ],
+     "end": "Shelby’s in his corner. Abbie’s in a van, somewhere. Next stop: Vantage."
+    },
+    "yesSkip": {
+     "title": "Wow. Okay.",
+     "art": "brendan",
      "style": {
       "kind": "text",
       "color": "white"
      },
      "beats": [
       {
-       "speaker": "Dee",
-       "text": "Same time next month? Bring the guy with the keyboard."
+       "speaker": "Shelby",
+       "text": "Wow. Okay."
       },
       {
-       "speaker": "Dan",
-       "text": "Okay, that’s actually cool. I hate it."
+       "speaker": "Scene",
+       "text": "Abbie buys him a sandwich. He feels great and terrible at the same time, which is how most of his decisions feel."
       }
      ],
-     "end": "Sixty dollars, a growler, and a second booking. Next stop: Vantage."
+     "end": "Shelby will remember this. So will he. Next stop: Vantage."
+    },
+    "maybeKeep": {
+     "title": "Inked",
+     "art": "shelby",
+     "style": {
+      "kind": "voice"
+     },
+     "beats": [
+      {
+       "speaker": "Abbie",
+       "text": "Go. I’ll save you a speaker."
+      },
+      {
+       "speaker": "Scene",
+       "text": "Lunch with Shelby is easy. They don’t talk about the divorce. They talk about the summer after graduation."
+      }
+     ],
+     "end": "An old friend back in his corner. Abbie, somewhere behind a soundboard. Next stop: Vantage."
+    },
+    "maybeSkip": {
+     "title": "Erased",
+     "art": "brendan",
+     "style": {
+      "kind": "text",
+      "color": "white"
+     },
+     "beats": [
+      {
+       "speaker": "Shelby",
+       "text": "No worries! Penciled things get erased 🙂"
+      },
+      {
+       "speaker": "Scene",
+       "text": "He and Abbie eat lunch on the van’s tailgate."
+      }
+     ],
+     "end": "Lunch on a tailgate with Abbie. Shelby says no worries, and maybe means it. Next stop: Vantage."
+    },
+    "noAbbie": {
+     "title": "The tailgate",
+     "art": "brendan",
+     "style": {
+      "kind": "voice"
+     },
+     "artDesc": "Brendan and Abbie eat sandwiches on the open tailgate of her van, speakers stacked behind them, arguing happily.",
+     "beats": [
+      {
+       "speaker": "Scene",
+       "text": "They load in for an hour, eat lunch on the tailgate, and argue about whether singing harmony counts as flirting."
+      },
+      {
+       "speaker": "Abbie",
+       "text": "It does."
+      }
+     ],
+     "end": "He finally gets her number. Next stop: Vantage."
     }
    }
   }

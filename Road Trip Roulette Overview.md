@@ -13383,15 +13383,23 @@ prioritizes a compelling, funny, addictive and relatable story over preserving p
   ending remain open. Prior Rain Check signatures, rewards and ending dialogue do not carry
   into this branch by default.
 
-**Draft chapters 5–8 (2026-11-26, Claude draft for owner revision)** — continue east on I-90 from the
-Bellevue detour, using the owner's candidate stops: 5 *Open mic* (Issaquah: stage name, set choice,
-offer to open in Ellensburg) → 6 *Trolls or the Point* (Issaquah morning: Mom's windshield offer
-paid/self-paid/skipped; troll sculpture vs Poo Poo Point; the post) → 7 *Pie or the ledge* (North Bend:
-Dad texts; Twin Peaks diner vs Rattlesnake Ledge, each ending in a possible wedding gig) → 8 *The opener*
-(Snoqualmie Pass → Ellensburg brewery set; a video goes around; Andrew fears the Pullman secret
-leaking). Ends point to Vantage next. Old crushes appear only as "liked your photo" notifications —
-nothing invented about the real people. Chapters don't share state yet (e.g. ch. 5's booking choice
-isn't remembered in ch. 8). Art names follow `<chapter>-<panel>` (e.g. `openmic-signup.png`).
+**Chapters 4–8 (owner direction 2026-12-01; Claude draft dialogue for owner revision)** — replaces
+the Bellevue detour and the 11/26 drafts. 4 *Woods Coffee* (Bellevue: windshield replaced — Mom pays
+if he said yes to her; ex Katie at Woods Coffee with a friend who looks like her sister: "those things
+are for people with updates" → he commits to the reunion in his head) → 5 *Trolls or the Point*
+(Issaquah with Yusen — owner calls him Grant in conversation; in the game he stays **Yusen**: troll
+photo, slightly funny, + Yusen's tip about Volition's open mic; or Poo Poo Point → promoter at the top,
+tandem paraglider / hang glider / hold the dogs → booking at **Volition Brewing, North Bend**) → 6 *Pie
+or the ledge* (North Bend before the show: diner or Rattlesnake Ledge, where a woman proposes to her
+boyfriend; the couple book him for their shotgun wedding at **Swiftwater, Cle Elum**; Volition gig;
+meets **Abbie**, sound engineer, blossoming love interest) → 7 *Swiftwater* (wedding, a guest films
+what will go viral; **Shelby**, recently divorced and a couple of glasses in, reminisces about the
+summer after graduation; lunch in Ellensburg? No (Abbie) / pencil it in (Shelby +1) / yes (Shelby +3,
+double negative if he doesn't show)) → 8 *Lunch plans* (Ellensburg: video at 400k views, Abbie
+reappears, the Shelby plan resolves by the earlier answer). Story memory: choices `set` flags
+(`windshield`, `shelbyLunch`, `shelby` = kept / stoodUp / passed / declined — for Shelby's later "good
+word"); panels `branch` on them; stored in the browser (`rtr.dialogue2.flags`), "Forget earlier
+choices" clears it. Points are shown in choice labels only; no running tally yet.
 
 **Saved character assets — first-pass designs**
 
