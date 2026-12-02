@@ -13384,8 +13384,10 @@ prioritizes a compelling, funny, addictive and relatable story over preserving p
   into this branch by default.
 
 **Chapters 4–8 (owner direction 2026-12-01; Claude draft dialogue for owner revision)** — replaces
-the Bellevue detour and the 11/26 drafts. 4 *Woods Coffee* (Bellevue: windshield replaced — Mom pays
-if he said yes to her; ex Katie at Woods Coffee with a friend who looks like her sister: "those things
+the Bellevue detour and the 11/26 drafts. 4 *Woods Coffee* (Bellevue — owner 2026-12-02: the windshield is fixed only if the player
+chooses: "Gotta run, windshield appointment" escapes Katie, or a fix / hit-the-road choice outside; free
+if he said yes to Mom, else $300 (pay or keep the crack); after a free fix he can text Mom thanks →
+`momThanks` = yes makes her more willing to buy him things later; `glass` = free / paid / cracked; ex Katie at Woods Coffee with a friend who looks like her sister: "those things
 are for people with updates" → he commits to the reunion in his head) → 5 *Trolls or the Point*
 (Issaquah with Yusen — owner calls him Grant in conversation; in the game he stays **Yusen**: troll
 photo, slightly funny, + Yusen's tip about Volition's open mic; or Poo Poo Point → promoter at the top,

@@ -1047,47 +1047,69 @@
       "kind": "text",
       "color": "white"
      },
+     "artDesc": "(No new art needed. Optional: reuse a car-interior or Woods Coffee image behind this.)",
      "beats": [
       {
        "speaker": "Scene",
-       "text": "The bill: $0. Mom called the shop and paid before he got there."
+       "text": "The bill: $0. He sends Mom the invoice like she asked, and she pays it from her couch in under a minute."
       },
       {
        "speaker": "Mom",
-       "text": "Got the invoice! Thank you for letting me do this, honey."
-      },
-      {
-       "speaker": "Mom",
-       "text": "Eat something green today."
-      },
-      {
-       "speaker": "Brendan",
-       "text": "Coffee beans are green at first."
+       "text": "Done! Drive safe, honey."
       }
      ],
-     "end": "He’s going to the reunion. And he’s going to have something to show for it.",
-     "nextChapter": "issaquah",
-     "artDesc": "(No new art needed — owner 2026-12-01. Optional: reuse the Woods Coffee or a car-interior image behind this.)"
+     "choices": [
+      {
+       "id": "thanks",
+       "label": "Text back: “Thank you, Mom ❤️” (Mom +)",
+       "to": "thanked",
+       "set": {
+        "glass": "free",
+        "momThanks": "yes"
+       }
+      },
+      {
+       "id": "nothanks",
+       "label": "Leave it at that.",
+       "to": "noThanks",
+       "set": {
+        "glass": "free",
+        "momThanks": "no"
+       }
+      }
+     ]
     },
     "glassSelf": {
-     "title": "Not noticing it",
+     "title": "Three hundred dollars",
      "art": "brendan",
      "style": {
       "kind": "voice"
      },
+     "artDesc": "(No new art needed. Optional: reuse a car-interior or Woods Coffee image behind this.)",
      "beats": [
       {
        "speaker": "Scene",
-       "text": "The bill: $300. He told Mom he didn’t notice the crack. He noticed it every day."
-      },
-      {
-       "speaker": "Scene",
-       "text": "He pays it himself and doesn’t tell her."
+       "text": "The bill: $300. He told Mom it was fine. It was not fine."
       }
      ],
-     "end": "He’s going to the reunion. And he’s going to have something to show for it.",
-     "nextChapter": "issaquah",
-     "artDesc": "(No new art needed — owner 2026-12-01. Optional: reuse the Woods Coffee or a car-interior image behind this.)"
+     "choices": [
+      {
+       "id": "pay",
+       "label": "Pay the $300.",
+       "to": "paid",
+       "set": {
+        "glass": "paid"
+       }
+      },
+      {
+       "id": "nope",
+       "label": "$300? The crack has character.",
+       "to": "cracked",
+       "set": {
+        "glass": "cracked"
+       }
+      }
+     ]
     },
     "woods": {
      "title": "Woods Coffee",
@@ -1097,10 +1119,6 @@
      },
      "artDesc": "Interior of Woods Coffee in Bellevue: warm wood, big windows, a line at the counter. Brendan, holding a to-go cup, stands talking to his ex, Katie, who is seated at a table with her friend — the friend looks so much like her she could be her sister.",
      "beats": [
-      {
-       "speaker": "Scene",
-       "text": "Bellevue. His windshield is being replaced two blocks away, which gives him ninety minutes and a coffee budget."
-      },
       {
        "speaker": "Scene",
        "text": "He orders a drip coffee and turns around into his past."
@@ -1236,6 +1254,11 @@
        "id": "silent",
        "label": "Smile. Say nothing. Leave a generous tip.",
        "to": "silent"
+      },
+      {
+       "id": "escape",
+       "label": "“Gotta run. My windshield appointment is in five minutes.”",
+       "to": "escape"
       }
      ]
     },
@@ -1255,7 +1278,7 @@
        "text": "He has no idea what he’s going to show them. He has a week to find out."
       }
      ],
-     "next": "pickup",
+     "next": "outside",
      "artDesc": "Woods Coffee: Brendan, jaw set, says “Wouldn’t miss it.” Katie’s smile freezes for half a second; her friend looks between them, delighted."
     },
     "silent": {
@@ -1267,22 +1290,75 @@
      "beats": [
       {
        "speaker": "Scene",
-       "text": "He walks out with his coffee, a new windshield, and a plan he hasn’t told anyone. Including himself."
+       "text": "He walks out with his coffee and a plan he hasn’t told anyone. Including himself."
       }
      ],
-     "next": "pickup",
+     "next": "outside",
      "artDesc": "Brendan drops a generous tip in the jar at the counter and walks out without looking back, coffee raised in a small salute. Katie watches him go."
     },
-    "pickup": {
-     "title": "New glass",
+    "escape": {
+     "title": "The escape hatch",
+     "art": "katie",
+     "style": {
+      "kind": "voice"
+     },
+     "artDesc": "Brendan already backing toward the Woods Coffee door, coffee raised in farewell, while Katie and her friend exchange a look.",
+     "beats": [
+      {
+       "speaker": "Katie",
+       "text": "A windshield appointment. Wow. Living the dream."
+      },
+      {
+       "speaker": "Brendan",
+       "text": "Somebody has to."
+      },
+      {
+       "speaker": "Scene",
+       "text": "He wasn’t going to go to the reunion. Now he has to. And now he has to get a windshield."
+      }
+     ],
+     "next": "shop"
+    },
+    "outside": {
+     "title": "The crack",
      "art": "brendan",
      "style": {
       "kind": "voice"
      },
+     "artDesc": "Outside Woods Coffee, Brendan stands by his car, looking at the long crack across the windshield; a glass-repair shop sign is visible down the block.",
      "beats": [
       {
        "speaker": "Scene",
-       "text": "Ninety minutes later he picks up the car. The new windshield is so clean it’s unsettling."
+       "text": "Outside, the crack across his windshield catches the light. There’s a glass shop down the block."
+      }
+     ],
+     "choices": [
+      {
+       "id": "fix",
+       "label": "Get the windshield fixed.",
+       "to": "shop"
+      },
+      {
+       "id": "skip",
+       "label": "Hit the road. The crack has character.",
+       "to": "cracked",
+       "set": {
+        "glass": "cracked"
+       }
+      }
+     ]
+    },
+    "shop": {
+     "title": "The glass shop",
+     "art": "brendan",
+     "style": {
+      "kind": "voice"
+     },
+     "artDesc": "(No new art needed. Optional: reuse a car-interior or Woods Coffee image behind this.)",
+     "beats": [
+      {
+       "speaker": "Scene",
+       "text": "The glass shop can do it in ninety minutes."
       }
      ],
      "branch": [
@@ -1295,8 +1371,81 @@
       {
        "to": "glassSelf"
       }
+     ]
+    },
+    "thanked": {
+     "title": "Thank you, Mom",
+     "art": "brendan",
+     "style": {
+      "kind": "text",
+      "color": "white"
+     },
+     "artDesc": "(No new art needed. Optional: reuse a car-interior or Woods Coffee image behind this.)",
+     "beats": [
+      {
+       "speaker": "Brendan",
+       "text": "Thank you, Mom ❤️"
+      },
+      {
+       "speaker": "Mom",
+       "text": "Anytime, honey. Let me know if you need anything on the road."
+      },
+      {
+       "speaker": "Mom",
+       "text": "And eat something green."
+      }
      ],
-     "artDesc": "(No new art needed — owner 2026-12-01. Optional: reuse the Woods Coffee or a car-interior image behind this.)"
+     "end": "A new windshield and a mom who’s glad she could help. He’s going to the reunion, and he’s going to have something to show for it.",
+     "nextChapter": "issaquah"
+    },
+    "noThanks": {
+     "title": "Paid",
+     "art": "brendan",
+     "style": {
+      "kind": "text",
+      "color": "white"
+     },
+     "artDesc": "(No new art needed. Optional: reuse a car-interior or Woods Coffee image behind this.)",
+     "beats": [
+      {
+       "speaker": "Scene",
+       "text": "She paid. He meant to say thanks. He’ll get to it."
+      }
+     ],
+     "end": "A new windshield, free. He’s going to the reunion, and he’s going to have something to show for it.",
+     "nextChapter": "issaquah"
+    },
+    "paid": {
+     "title": "Paid in full",
+     "art": "brendan",
+     "style": {
+      "kind": "voice"
+     },
+     "artDesc": "(No new art needed. Optional: reuse a car-interior or Woods Coffee image behind this.)",
+     "beats": [
+      {
+       "speaker": "Scene",
+       "text": "Ninety minutes and $300 later, the new windshield is so clean it’s unsettling. He doesn’t tell Mom."
+      }
+     ],
+     "end": "He’s going to the reunion. And he’s going to have something to show for it — starting with a windshield.",
+     "nextChapter": "issaquah"
+    },
+    "cracked": {
+     "title": "Character crack",
+     "art": "brendan",
+     "style": {
+      "kind": "voice"
+     },
+     "artDesc": "(No new art needed. Optional: reuse a car-interior or Woods Coffee image behind this.)",
+     "beats": [
+      {
+       "speaker": "Scene",
+       "text": "He pulls onto the road. The crack catches the sun right at eye level, like it’s trying to tell him something."
+      }
+     ],
+     "end": "He’s going to the reunion. And he’s going to have something to show for it.",
+     "nextChapter": "issaquah"
     }
    }
   },
