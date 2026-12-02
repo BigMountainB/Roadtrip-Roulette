@@ -49,6 +49,12 @@
    "name": "Yusen",
    "role": "The former college roommate",
    "note": "Playful, curious, and actually willing to make plans. His detour may turn into an afternoon."
+  },
+  {
+   "id": "abbie",
+   "name": "Abbie",
+   "role": "The sound engineer",
+   "note": "Runs sound at Volition Brewing in North Bend and follows the gear from show to show. She notices everything, including a rushed bridge."
   }
  ],
  "chapters": [
@@ -1889,7 +1895,7 @@
      "style": {
       "kind": "voice"
      },
-     "artDesc": "Volition Brewing in North Bend at night: a cozy taproom and a small stage under string lights. Brendan plays; at the soundboard in the back, a woman with a pencil behind her ear (Abbie) is the only one watching him instead of her phone. The engaged couple cheers in the front row.",
+     "artDesc": "Volition Brewing in North Bend at night: a cozy taproom and a small stage under string lights. Brendan plays; at the soundboard in the back, Abbie (match her character reference sheet: long wavy strawberry-blonde hair, sunglasses pushed up on her head) is the only one watching him instead of her phone. The engaged couple cheers in the front row.",
      "beats": [
       {
        "speaker": "Scene",
@@ -1904,11 +1910,11 @@
     },
     "abbie": {
      "title": "Abbie",
-     "art": "brendan",
+     "art": "abbie",
      "style": {
       "kind": "voice"
      },
-     "artDesc": "After the set, at the bar: Abbie (warm, sharp-eyed, flannel shirt, pencil behind her ear) hands Brendan a beer. He’s sweaty and grinning; she’s amused.",
+     "artDesc": "After the set, at the bar: Abbie (match her character reference sheet: long wavy strawberry-blonde hair, sunglasses pushed up on her head) hands Brendan a beer. He’s sweaty and grinning; she’s amused.",
      "beats": [
       {
        "speaker": "Abbie",
@@ -1951,7 +1957,7 @@
     },
     "exclusive": {
      "title": "Exclusive",
-     "art": "brendan",
+     "art": "abbie",
      "style": {
       "kind": "voice"
      },
@@ -1970,7 +1976,7 @@
     },
     "truth": {
      "title": "The first true thing",
-     "art": "brendan",
+     "art": "abbie",
      "style": {
       "kind": "voice"
      },
@@ -1989,7 +1995,7 @@
     },
     "harmony": {
      "title": "The encore",
-     "art": "brendan",
+     "art": "abbie",
      "style": {
       "kind": "voice"
      },
@@ -2245,7 +2251,7 @@
     },
     "abbie": {
      "title": "The van",
-     "art": "brendan",
+     "art": "abbie",
      "style": {
       "kind": "voice"
      },
@@ -2366,7 +2372,7 @@
     },
     "planNo": {
      "title": "No pencil",
-     "art": "brendan",
+     "art": "abbie",
      "style": {
       "kind": "voice"
      },
@@ -2472,7 +2478,7 @@
     },
     "noAbbie": {
      "title": "The tailgate",
-     "art": "brendan",
+     "art": "abbie",
      "style": {
       "kind": "voice"
      },

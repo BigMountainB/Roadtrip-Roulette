@@ -7,7 +7,7 @@ const portraits={},sheets={};
 for(const c of cast){
  const src=`art-source/shared/${c.id}_2026_11_06/${c.id}_character_reference_v1.png`;
  const meta=await sharp(src).metadata();
- portraits[c.id]='data:image/webp;base64,'+(await sharp(src).extract({left:Math.round(meta.width*(c.id==='sarah'?.425:.245)),top:0,width:Math.round(meta.width*.26),height:Math.round(meta.height*.49)}).resize(260,320,{fit:'cover'}).webp({quality:78}).toBuffer()).toString('base64');
+ portraits[c.id]='data:image/webp;base64,'+(await sharp(src).extract({left:Math.round(meta.width*({sarah:.425,abbie:.39}[c.id]??.245)),top:0,width:Math.round(meta.width*.26),height:Math.round(meta.height*.49)}).resize(260,320,{fit:'cover'}).webp({quality:78}).toBuffer()).toString('base64');
  sheets[c.id]='data:image/webp;base64,'+(await sharp(src).resize({width:1100}).webp({quality:80}).toBuffer()).toString('base64');
 }
 // Panel art (owner 2026-11-23): every image in Story Playtest 2/images becomes art/<name>.webp next to
