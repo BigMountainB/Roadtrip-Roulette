@@ -1489,6 +1489,9 @@
        "label": "Let’s hike the Point. I could use some clarity.",
        "to": "hike"
       }
+     ],
+     "images": [
+      "detour-fork"
      ]
     },
     "troll": {
@@ -1563,7 +1566,10 @@
        "text": "You did say that. Only you."
       }
      ],
-     "next": "top"
+     "next": "top",
+     "images": [
+      "detour-walk-1"
+     ]
     },
     "top": {
      "title": "The promoter",
