@@ -1311,13 +1311,9 @@
       {
        "speaker": "Brendan",
        "text": "Somebody has to."
-      },
-      {
-       "speaker": "Scene",
-       "text": "He wasn’t going to go to the reunion. Now he has to. And now he has to get a windshield."
       }
      ],
-     "next": "shop"
+     "next": "outside"
     },
     "outside": {
      "title": "The crack",
